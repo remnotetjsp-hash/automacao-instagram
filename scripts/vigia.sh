@@ -13,8 +13,28 @@ salvar() {
     for i in 1 2 3; do git pull --rebase --autostash -q origin main && git push -q origin HEAD:main && break; sleep 5; done
   fi
 }
+importar() {
+  # Mídias que chegam por zip no Google Drive (queue/importar.csv: id,drive_id). Cada zip é extraído uma vez em media/ia.
+  [ -f queue/importar.csv ] || return 0
+  tail -n +2 queue/importar.csv | tr -d '\r' | while IFS=, read -r id drive; do
+    [ -z "$id" ] && continue
+    [ -f "media/.importado_$id" ] && continue
+    curl -sL -o /tmp/imp.zip "https://drive.usercontent.google.com/download?id=$drive&export=download&confirm=t" || continue
+    if unzip -tq /tmp/imp.zip >/dev/null 2>&1; then
+      mkdir -p media/ia && unzip -oq /tmp/imp.zip -d media/ia && touch "media/.importado_$id" && echo "importado: $id"
+    else
+      echo "falha ao baixar o zip $id"
+    fi
+  done
+  git add media 2>/dev/null || true
+  if ! git diff --cached --quiet; then
+    git commit -q -m "midias importadas do Drive"
+    for i in 1 2 3; do git pull --rebase --autostash -q origin main && git push -q origin HEAD:main && break; sleep 5; done
+  fi
+}
 while [ "$(date +%s)" -lt "$FIM" ]; do
   git pull --rebase --autostash -q origin main || true
+  importar
   python3 scripts/publish.py || echo "robô falhou nesta volta"
   python3 scripts/metricas.py || true
   salvar

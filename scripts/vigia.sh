@@ -4,6 +4,11 @@
 # execução nova, então a vigia se encadeia sozinha, sem depender de navegador ou computador ligado.
 git config user.name "publicador"
 git config user.email "publicador@users.noreply.github.com"
+# Já deixa a próxima execução na fila (fica aguardando por causa do concurrency). Se esta execução
+# for cancelada ou cair no meio, a próxima começa sozinha e a corrente não para.
+curl -s -o /dev/null -w "execução seguinte na fila: HTTP %{http_code}\n" -X POST \
+  -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" \
+  "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/workflows/publish.yml/dispatches" -d '{"ref":"main"}'
 FIM=$(( $(date +%s) + ${DURACAO_MIN:-340} * 60 ))
 salvar() {
   git add queue/fila.csv

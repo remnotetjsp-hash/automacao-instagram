@@ -2133,7 +2133,7 @@ Exemplo com dados fictícios.
 Leonardo Rezende
 Especialista em dívidas empresariais
 
-#claudeai #produtividade #advocacia #rotina #advogados",erro,,1,"HTTP 400: {""error"":{""message"":""Error validating access token: Session has expired on Thursday, 03-Dec-26 11:09:17 PST. The current time is Thursday, 03-Dec-26 14:47:55 PST."",""type"":""OAuthException"",""code"":190,""error_subcode"":0,""fbtrace_id"":""AXZq84XMDJSZ1gxIWxDd7hg""}}"
+#claudeai #produtividade #advocacia #rotina #advogados",erro,,1,"HTTP 400: {""error"":{""message"":""Error validating access token: Session has expired on Thursday, 03-Dec-26 11:09:17 PST. The current time is Thursday, 03-Dec-26 14:51:57 PST."",""type"":""OAuthException"",""code"":190,""error_subcode"":0,""fbtrace_id"":""AvpGSD4SkWFoGqQOC6zKOGi""}}"
 v3_ia_d11_post,2026-12-03T20:45:00,imagem,ia/l3_agenda_post_01.jpg,"Conector não é para ligar tudo. Agenda eu ligo. E-mail, só a conta do escritório. Drive inteiro, não: organizo por pasta de cliente e peço só a pasta do caso.
 
 Comenta AGENDA que eu te mando a tarefa do resumo da semana.

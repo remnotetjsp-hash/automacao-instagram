@@ -2133,7 +2133,7 @@ Exemplo com dados fictícios.
 Leonardo Rezende
 Especialista em dívidas empresariais
 
-#claudeai #produtividade #advocacia #rotina #advogados",erro,,1,"HTTP 400: {""error"":{""message"":""Error validating access token: Session has expired on Thursday, 03-Dec-26 11:09:17 PST. The current time is Thursday, 03-Dec-26 21:12:03 PST."",""type"":""OAuthException"",""code"":190,""error_subcode"":0,""fbtrace_id"":""AsyyP6FRdyIezt_fLsVUxaX""}}"
+#claudeai #produtividade #advocacia #rotina #advogados",erro,,1,"HTTP 400: {""error"":{""message"":""Error validating access token: Session has expired on Thursday, 03-Dec-26 11:09:17 PST. The current time is Thursday, 03-Dec-26 21:16:05 PST."",""type"":""OAuthException"",""code"":190,""error_subcode"":0,""fbtrace_id"":""A9xOnCr98oP3rF_HZ9-FcR8""}}"
 v3_ia_d11_post,2026-12-03T20:45:00,imagem,ia/l3_agenda_post_01.jpg,"Conector não é para ligar tudo. Agenda eu ligo. E-mail, só a conta do escritório. Drive inteiro, não: organizo por pasta de cliente e peço só a pasta do caso.
 
 Comenta AGENDA que eu te mando a tarefa do resumo da semana.
@@ -2141,7 +2141,7 @@ Comenta AGENDA que eu te mando a tarefa do resumo da semana.
 Leonardo Rezende
 Especialista em dívidas empresariais
 
-#claudeai #lgpd #advocacia #produtividade #advogados",erro,,1,"HTTP 400: {""error"":{""message"":""Error validating access token: Session has expired on Thursday, 03-Dec-26 11:09:17 PST. The current time is Thursday, 03-Dec-26 21:12:03 PST."",""type"":""OAuthException"",""code"":190,""error_subcode"":0,""fbtrace_id"":""A_ps8mkkCdqatRMro4MvsaJ""}}"
+#claudeai #lgpd #advocacia #produtividade #advogados",erro,,1,"HTTP 400: {""error"":{""message"":""Error validating access token: Session has expired on Thursday, 03-Dec-26 11:09:17 PST. The current time is Thursday, 03-Dec-26 21:16:05 PST."",""type"":""OAuthException"",""code"":190,""error_subcode"":0,""fbtrace_id"":""AVwlAT-IPXiJRVC1pHZuDlr""}}"
 v3_ia_d6_reel_teste,2026-12-04T11:30:00,reel_teste,ia/l2_motion_ccb.mp4|ia/l2_motion_ccb_capa.jpg,"Uma CCB de 31 páginas vira uma ficha com a página de cada dado.
 
 É o que a skill faz no Claude: lê o contrato, monta a ficha e faz três contas de conferência (taxa anual x mensal, liberado x financiado, parcela x prazo). Você confere as páginas marcadas antes de usar em peça.

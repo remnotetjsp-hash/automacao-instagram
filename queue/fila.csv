@@ -2153,7 +2153,7 @@ Exemplo com dados fictícios.
 Leonardo Rezende
 Especialista em dívidas empresariais
 
-#claudeai #direitobancario #advocacia #ccb #inteligenciaartificial",erro,,1,"HTTP 400: {""error"":{""message"":""Error validating access token: Session has expired on Thursday, 03-Dec-26 11:09:17 PST. The current time is Friday, 04-Dec-26 06:33:36 PST."",""type"":""OAuthException"",""code"":190,""error_subcode"":0,""fbtrace_id"":""AgVCiHmA7wwxyedRWp0tsrH""}}"
+#claudeai #direitobancario #advocacia #ccb #inteligenciaartificial",erro,,2,"HTTP 400: {""error"":{""message"":""Error validating access token: Session has expired on Thursday, 03-Dec-26 11:09:17 PST. The current time is Friday, 04-Dec-26 06:37:39 PST."",""type"":""OAuthException"",""code"":190,""error_subcode"":0,""fbtrace_id"":""Al-gZWEBItF8vzLje7R6f8H""}}"
 v3_ia_d12_car,2026-12-04T12:15:00,carrossel,ia/l3_drive_01.jpg|ia/l3_drive_02.jpg|ia/l3_drive_03.jpg|ia/l3_drive_04.jpg|ia/l3_drive_05.jpg|ia/l3_drive_06.jpg|ia/l3_drive_07.jpg,"Cliente na linha e o aditivo perdido entre 40 PDFs.
 
 Com o Google Drive conectado ao Claude, você pergunta como falaria e ele acha o arquivo e responde com o dado e a página. No carrossel, como conectar e o pedido.

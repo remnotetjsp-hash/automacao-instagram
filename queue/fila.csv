@@ -2177,7 +2177,7 @@ Exemplo com dados fictícios.
 Leonardo Rezende
 Especialista em dívidas empresariais
 
-#claudeai #googledrive #advocacia #produtividade #advogados",erro,,1,"HTTP 400: {""error"":{""message"":""Error validating access token: Session has expired on Thursday, 03-Dec-26 11:09:17 PST. The current time is Friday, 04-Dec-26 19:54:21 PST."",""type"":""OAuthException"",""code"":190,""error_subcode"":0,""fbtrace_id"":""AajXIM92Zo1yjtaJX-Gypft""}}"
+#claudeai #googledrive #advocacia #produtividade #advogados",erro,,1,"HTTP 400: {""error"":{""message"":""Error validating access token: Session has expired on Thursday, 03-Dec-26 11:09:17 PST. The current time is Friday, 04-Dec-26 19:58:23 PST."",""type"":""OAuthException"",""code"":190,""error_subcode"":0,""fbtrace_id"":""ACF7DM5Uwbhgq0PNnSLwWky""}}"
 v3_ia_d12_post,2026-12-04T20:45:00,imagem,ia/l3_drive_post_01.jpg,"Nome de arquivo que o Claude acha de primeira: código do cliente no começo, tipo e parte no meio, ano e mês no fim. Exemplo: 014_CCB_BancoX_2026-03.pdf.
 
 Comenta DRIVE que eu te mando o guia do conector.
@@ -2185,7 +2185,7 @@ Comenta DRIVE que eu te mando o guia do conector.
 Leonardo Rezende
 Especialista em dívidas empresariais
 
-#advocacia #organizacao #claudeai #googledrive #advogados",erro,,1,"HTTP 400: {""error"":{""message"":""Error validating access token: Session has expired on Thursday, 03-Dec-26 11:09:17 PST. The current time is Friday, 04-Dec-26 19:54:21 PST."",""type"":""OAuthException"",""code"":190,""error_subcode"":0,""fbtrace_id"":""Aj4CxE8gxYI1tjdKUCxfVaI""}}"
+#advocacia #organizacao #claudeai #googledrive #advogados",erro,,1,"HTTP 400: {""error"":{""message"":""Error validating access token: Session has expired on Thursday, 03-Dec-26 11:09:17 PST. The current time is Friday, 04-Dec-26 19:58:23 PST."",""type"":""OAuthException"",""code"":190,""error_subcode"":0,""fbtrace_id"":""At7NjzCR_3rIUAVDB1uMmlE""}}"
 v3_ia_d7_reel_teste,2026-12-05T11:30:00,reel_teste,ia/l2_motion_esaj.mp4|ia/l2_motion_esaj_capa.jpg,"Abrir processo por processo no e-SAJ não precisa ser a sua manhã.
 
 O Claude no Chrome faz a consulta pública por OAB e devolve uma tabela com número, classe, vara, última movimentação e data. Sem login e sem abrir autos, e a tabela não substitui a intimação.

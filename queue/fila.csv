@@ -2197,7 +2197,7 @@ Fonte: esaj.tjsp.jus.br, Consulta de Processos do 1º Grau. Exemplo com dados fi
 Leonardo Rezende
 Especialista em dívidas empresariais
 
-#esaj #tjsp #claudeai #advocacia #inteligenciaartificial",erro,,1,"HTTP 400: {""error"":{""message"":""Error validating access token: Session has expired on Thursday, 03-Dec-26 11:09:17 PST. The current time is Saturday, 05-Dec-26 06:31:30 PST."",""type"":""OAuthException"",""code"":190,""error_subcode"":0,""fbtrace_id"":""AEN7kbgPzEaVODafdw546fs""}}"
+#esaj #tjsp #claudeai #advocacia #inteligenciaartificial",erro,,2,"HTTP 400: {""error"":{""message"":""Error validating access token: Session has expired on Thursday, 03-Dec-26 11:09:17 PST. The current time is Saturday, 05-Dec-26 06:35:32 PST."",""type"":""OAuthException"",""code"":190,""error_subcode"":0,""fbtrace_id"":""AIQnwZulV0JZPtgCp2VHaz7""}}"
 v3_ia_d13_car,2026-12-05T12:15:00,carrossel,ia/l3_audiencia_01.jpg|ia/l3_audiencia_02.jpg|ia/l3_audiencia_03.jpg|ia/l3_audiencia_04.jpg|ia/l3_audiencia_05.jpg|ia/l3_audiencia_06.jpg|ia/l3_audiencia_07.jpg,"Véspera de audiência: reler as peças, achar o que está em disputa e pensar nas perguntas.
 
 No carrossel, o pedido para o Claude montar o roteiro a partir dos autos: pontos controvertidos com a página, perguntas para cada testemunha e o que pedir que conste em ata. É rascunho; a estratégia é sua.

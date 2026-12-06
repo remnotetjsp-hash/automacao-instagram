@@ -2209,7 +2209,7 @@ Fontes: CPC, arts. 357 e 455. Exemplo com dados fictícios.
 Leonardo Rezende
 Especialista em dívidas empresariais
 
-#audiencia #advocacia #processocivil #claudeai #advogados",erro,,1,"HTTP 400: {""error"":{""message"":""Error validating access token: Session has expired on Thursday, 03-Dec-26 11:09:17 PST. The current time is Saturday, 05-Dec-26 17:30:10 PST."",""type"":""OAuthException"",""code"":190,""error_subcode"":0,""fbtrace_id"":""AB9Mbou6Nfv85-7r8443P8f""}}"
+#audiencia #advocacia #processocivil #claudeai #advogados",erro,,1,"HTTP 400: {""error"":{""message"":""Error validating access token: Session has expired on Thursday, 03-Dec-26 11:09:17 PST. The current time is Saturday, 05-Dec-26 17:34:12 PST."",""type"":""OAuthException"",""code"":190,""error_subcode"":0,""fbtrace_id"":""AMynfVbeKP6YuP2DkSsyERv""}}"
 v3_ia_d13_reel,2026-12-05T19:30:00,reel,ia/l3_motion_audiencia.mp4|ia/l3_motion_audiencia_capa.jpg,"Audiência amanhã? Suba as peças num projeto e peça o roteiro: pontos, provas e perguntas.
 
 Comenta AUDIENCIA que eu te mando no direct o pedido pronto.
@@ -2219,7 +2219,7 @@ Exemplo com dados fictícios.
 Leonardo Rezende
 Especialista em dívidas empresariais
 
-#audiencia #advocacia #claudeai #processocivil #advogados",erro,,1,"HTTP 400: {""error"":{""message"":""Error validating access token: Session has expired on Thursday, 03-Dec-26 11:09:17 PST. The current time is Saturday, 05-Dec-26 17:30:10 PST."",""type"":""OAuthException"",""code"":190,""error_subcode"":0,""fbtrace_id"":""AB0Sady4AFZSID7WXSrlCL9""}}"
+#audiencia #advocacia #claudeai #processocivil #advogados",erro,,1,"HTTP 400: {""error"":{""message"":""Error validating access token: Session has expired on Thursday, 03-Dec-26 11:09:17 PST. The current time is Saturday, 05-Dec-26 17:34:12 PST."",""type"":""OAuthException"",""code"":190,""error_subcode"":0,""fbtrace_id"":""AIYsXwc2KXhyeHs4n94Cdg2""}}"
 v3_ia_d13_post,2026-12-05T20:45:00,imagem,ia/l3_audiencia_post_01.jpg,"Checklist da véspera: os pontos controvertidos estão fixados no saneamento? As testemunhas foram intimadas ou vão comparecer sem intimação? Os documentos estão separados e marcados?
 
 Comenta AUDIENCIA que eu te mando o pedido do roteiro.
@@ -2229,7 +2229,7 @@ Fontes: CPC, arts. 357 e 455.
 Leonardo Rezende
 Especialista em dívidas empresariais
 
-#audiencia #processocivil #advocacia #checklist #advogados",erro,,1,"HTTP 400: {""error"":{""message"":""Error validating access token: Session has expired on Thursday, 03-Dec-26 11:09:17 PST. The current time is Saturday, 05-Dec-26 17:30:10 PST."",""type"":""OAuthException"",""code"":190,""error_subcode"":0,""fbtrace_id"":""AqET_0Hp4JTdwlkWGHFRxMa""}}"
+#audiencia #processocivil #advocacia #checklist #advogados",erro,,1,"HTTP 400: {""error"":{""message"":""Error validating access token: Session has expired on Thursday, 03-Dec-26 11:09:17 PST. The current time is Saturday, 05-Dec-26 17:34:12 PST."",""type"":""OAuthException"",""code"":190,""error_subcode"":0,""fbtrace_id"":""ADYmRtiaq6qwajSY5X0icpW""}}"
 v3_ia_d8_reel_teste,2026-12-06T11:30:00,reel_teste,ia/l2_motion_mapa.mp4|ia/l2_motion_mapa_capa.jpg,"Quanto a empresa deve, e para quem? Antes de negociar, tudo vira um mapa.
 
 Uma linha por dívida, o que é do CNPJ e o que já atinge o CPF do sócio pelo aval, e uma sugestão de por onde começar. Os saldos são os dos documentos, sem atualização; a estratégia é do advogado.

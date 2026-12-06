@@ -2241,7 +2241,7 @@ Exemplo com dados fictícios.
 Leonardo Rezende
 Especialista em dívidas empresariais
 
-#dividasempresariais #claudeai #advocacia #aval #gestaodepassivos",pendente,,0,
+#dividasempresariais #claudeai #advocacia #aval #gestaodepassivos",erro,,1,"HTTP 400: {""error"":{""message"":""Error validating access token: Session has expired on Thursday, 03-Dec-26 11:09:17 PST. The current time is Sunday, 06-Dec-26 06:33:47 PST."",""type"":""OAuthException"",""code"":190,""error_subcode"":0,""fbtrace_id"":""A9FDemip0jnpP-e4oBKzZUJ""}}"
 v3_ia_d15_car,2026-12-07T12:15:00,carrossel,ia/l3_planilha_01.jpg|ia/l3_planilha_02.jpg|ia/l3_planilha_03.jpg|ia/l3_planilha_04.jpg|ia/l3_planilha_05.jpg|ia/l3_planilha_06.jpg|ia/l3_planilha_07.jpg,"Processos no sistema, prazos na agenda, honorários numa planilha antiga. Dá para juntar tudo em um pedido.
 
 No carrossel, o pedido para o Claude criar o arquivo Excel com uma linha por processo, filtros e resumo por fase. As datas são as que você informou: confira no sistema do tribunal.

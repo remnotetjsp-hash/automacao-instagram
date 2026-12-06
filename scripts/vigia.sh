@@ -9,6 +9,16 @@ git config user.email "publicador@users.noreply.github.com"
 curl -s -o /dev/null -w "execução seguinte na fila: HTTP %{http_code}\n" -X POST \
   -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github+json" \
   "https://api.github.com/repos/$GITHUB_REPOSITORY/actions/workflows/publish.yml/dispatches" -d '{"ref":"main"}'
+# Confere o token do Instagram no começo de cada execução (mostra só o @ da conta ou o erro, nunca o token)
+python3 - <<'PY' || true
+import os, json, urllib.request, urllib.parse
+u = "https://graph.instagram.com/v22.0/me?" + urllib.parse.urlencode({"fields": "username", "access_token": os.environ.get("IG_TOKEN", "")})
+try:
+    print("token do Instagram: ok, conta @" + json.load(urllib.request.urlopen(u, timeout=30))["username"])
+except Exception as e:
+    corpo = e.read().decode("utf-8", "replace")[:300] if hasattr(e, "read") else str(e)
+    print("token do Instagram: ERRO", corpo)
+PY
 FIM=$(( $(date +%s) + ${DURACAO_MIN:-340} * 60 ))
 salvar() {
   git add queue/fila.csv

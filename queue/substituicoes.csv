@@ -1,5 +1,5 @@
-id_antigo,id,tipo,datetime,arquivo,legenda
-v3_rg09,v3_rg09_hoje,reel,2026-10-27T13:30:00,reels/rg09.mp4,"Muitas vezes o gerente simpatiza com a sua proposta, mas quem aprova é outra instância dentro do banco, com regras e limites próprios de decisão.
+id_antigo,id,datetime,tipo,arquivo,legenda
+v3_rg09,v3_rg09_hoje,2026-10-27T13:30:00,reel,reels/rg09.mp4,"Muitas vezes o gerente simpatiza com a sua proposta, mas quem aprova é outra instância dentro do banco, com regras e limites próprios de decisão.
 
 Isso explica por que algumas respostas demoram ou chegam diferentes do que foi conversado. Não é falta de interesse, é o caminho interno da análise.
 
@@ -9,7 +9,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #comitedecredito #gerentedebanco #negociacaobancaria #gestaodepassivos #empresario"
-v3_info_549,v3_car_patrimonio_2026,carrossel,2026-10-27T17:00:00,info/car_patrimonio_2026_01.jpg|info/car_patrimonio_2026_02.jpg|info/car_patrimonio_2026_03.jpg|info/car_patrimonio_2026_04.jpg|info/car_patrimonio_2026_05.jpg,"A eleição terminou, mas para quem tem empresa a conversa continua: as regras de imposto mudaram e as dívidas não esperam o resultado das urnas.
+v3_info_549,v3_car_patrimonio_2026,2026-10-27T17:00:00,carrossel,info/car_patrimonio_2026_01.jpg|info/car_patrimonio_2026_02.jpg|info/car_patrimonio_2026_03.jpg|info/car_patrimonio_2026_04.jpg|info/car_patrimonio_2026_05.jpg,"A eleição terminou, mas para quem tem empresa a conversa continua: as regras de imposto mudaram e as dívidas não esperam o resultado das urnas.
 
 Antes de pensar em holding, vale olhar o que você já assinou. Aval e fiança colocam seus bens pessoais como garantia da empresa. Holding funciona melhor quando é planejada com antecedência, antes de qualquer aperto.
 
@@ -21,7 +21,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #gestaodepassivos #dividaempresarial #holdingpatrimonial #planejamentopatrimonial #direitobancario"
-v3_info_556,v3_n_chilli_beans,imagem,2026-11-03T11:45:00,info/n_chilli_beans.jpg,"A Chilli Beans entrou com pedido de recuperação extrajudicial para renegociar R$ 340 milhões em dívidas com bancos e fundos.
+v3_info_556,v3_n_chilli_beans,2026-11-03T11:45:00,imagem,info/n_chilli_beans.jpg,"A Chilli Beans entrou com pedido de recuperação extrajudicial para renegociar R$ 340 milhões em dívidas com bancos e fundos.
 
 O que chama atenção é o formato. A empresa fechou um acordo com os principais credores antes e só depois levou para a Justiça homologar. Fornecedores e funcionários ficaram fora. E os próprios credores vão colocar até R$ 50 milhões de dinheiro novo.
 
@@ -33,7 +33,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #chillibeans #recuperacaoextrajudicial #dividasempresariais #gestaodepassivos #empresario"
-v3_rb10,v3_n_galipolo_bc,reel,2026-11-03T18:45:00,reels/n_galipolo_bc.mp4,"O presidente do Banco Central, Gabriel Galípolo, disse na última terça (27) que o BC vai anunciar novas medidas ainda este ano para conter a oferta agressiva de crédito.
+v3_rb10,v3_n_galipolo_bc,2026-11-03T18:45:00,reel,reels/n_galipolo_bc.mp4,"O presidente do Banco Central, Gabriel Galípolo, disse na última terça (27) que o BC vai anunciar novas medidas ainda este ano para conter a oferta agressiva de crédito.
 
 O motivo: 20,3 milhões de brasileiros já estão no que o BC chama de endividamento de risco. O foco são justamente as pessoas que vivem no rotativo do cartão e quem já está com parcelas atrasadas.
 
@@ -45,7 +45,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #bancocentral #superendividamento #dividasempresariais #credito #gestaodepassivos"
-v3_info_566,v3_n_car_prospera_mei,carrossel,2026-11-03T20:45:00,info/n_car_prospera_mei_01.jpg|info/n_car_prospera_mei_02.jpg|info/n_car_prospera_mei_03.jpg|info/n_car_prospera_mei_04.jpg|info/n_car_prospera_mei_05.jpg,"O presidente Lula sancionou o Prospera MEI. A lei perdoa as dívidas do MEI com a União: DAS em atraso, com multas e juros, de débitos até 13 de outubro. O perdão começa em janeiro de 2027, e para mantê-lo é preciso pagar o DAS em dia nos seis primeiros meses.
+v3_info_566,v3_n_car_prospera_mei,2026-11-03T20:45:00,carrossel,info/n_car_prospera_mei_01.jpg|info/n_car_prospera_mei_02.jpg|info/n_car_prospera_mei_03.jpg|info/n_car_prospera_mei_04.jpg|info/n_car_prospera_mei_05.jpg,"O presidente Lula sancionou o Prospera MEI. A lei perdoa as dívidas do MEI com a União: DAS em atraso, com multas e juros, de débitos até 13 de outubro. O perdão começa em janeiro de 2027, e para mantê-lo é preciso pagar o DAS em dia nos seis primeiros meses.
 
 Só que a dívida com banco ficou de fora. Empréstimo, cartão, cheque especial e capital de giro continuam valendo. Para essas, o governo prevê leilões a partir de novembro, dentro do Desenrola 3.0, com desconto mínimo de 90% para o banco que quiser participar. Participar é escolha do banco.
 
@@ -57,7 +57,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #mei #prosperamei #dividas #desenrola #microempreendedor"
-v3_n_car_prospera_mei,v3_n_car_prospera_mei_b,carrossel,2026-11-04T15:15:00,info/n_car_prospera_mei_01.jpg|info/n_car_prospera_mei_02.jpg|info/n_car_prospera_mei_03.jpg|info/n_car_prospera_mei_04.jpg|info/n_car_prospera_mei_05.jpg,"O presidente Lula sancionou o Prospera MEI. A lei perdoa a dívida do MEI com a União: a contribuição ao INSS que vem no DAS, em atraso até 13 de outubro, com multas e juros. ICMS e ISS ficam de fora. O perdão vale a partir de janeiro de 2027, e para mantê-lo é preciso pagar o DAS em dia nos seis primeiros meses de 2027.
+v3_n_car_prospera_mei,v3_n_car_prospera_mei_b,2026-11-04T15:15:00,carrossel,info/n_car_prospera_mei_01.jpg|info/n_car_prospera_mei_02.jpg|info/n_car_prospera_mei_03.jpg|info/n_car_prospera_mei_04.jpg|info/n_car_prospera_mei_05.jpg,"O presidente Lula sancionou o Prospera MEI. A lei perdoa a dívida do MEI com a União: a contribuição ao INSS que vem no DAS, em atraso até 13 de outubro, com multas e juros. ICMS e ISS ficam de fora. O perdão vale a partir de janeiro de 2027, e para mantê-lo é preciso pagar o DAS em dia nos seis primeiros meses de 2027.
 
 Só que a dívida com banco ficou de fora. Empréstimo, cartão, cheque especial e capital de giro continuam valendo. Para essas, o governo prevê leilões a partir de novembro, dentro do Desenrola 3.0, com desconto mínimo de 90% para o banco que quiser participar. Participar é escolha do banco.
 
@@ -69,7 +69,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #mei #prosperamei #dividas #desenrola #microempreendedor"
-v3_info_448,v3_s04_est,imagem,2026-11-04T11:45:00,info/s04_estatico_copom.jpg,"O Copom anuncia hoje a nova taxa Selic. Ela está em 13,75% ao ano, depois de cinco cortes seguidos em 2026. Começou o ano em 15%.
+v3_info_448,v3_s04_est,2026-11-04T11:45:00,imagem,info/s04_estatico_copom.jpg,"O Copom anuncia hoje a nova taxa Selic. Ela está em 13,75% ao ano, depois de cinco cortes seguidos em 2026. Começou o ano em 15%.
 
 Depois da eleição, o mercado passou a apostar que o Banco Central pode fazer uma pausa nos cortes.
 
@@ -83,7 +83,7 @@ Especialista em dívidas empresariais
 #selic #copom #juros #dividasempresariais #gestaodepassivos
 
 Fontes: Banco Central (histórico oficial da Selic); Estadão, Veja e Money Times (apostas na B3, 29-30/10)."
-v3_rg17,v3_s04_reel,reel,2026-11-04T18:45:00,reels/s04_pix_mei_golpe.mp4,"Recebeu mensagem dizendo que o seu Pix MEI foi liberado? É golpe.
+v3_rg17,v3_s04_reel,2026-11-04T18:45:00,reel,reels/s04_pix_mei_golpe.mp4,"Recebeu mensagem dizendo que o seu Pix MEI foi liberado? É golpe.
 
 Quem avisou foi o próprio ministro do Empreendedorismo, Paulo Pereira, no Bom Dia, Ministro da última quinta (29/10): o Pix MEI só começa a ser implementado em 2027. Este ano não tem, porque é ano eleitoral e o programa foi colocado no orçamento do ano que vem.
 
@@ -105,7 +105,7 @@ Especialista em dívidas empresariais
 Fontes: Canal Gov (Bom Dia, Ministro, 29/10/2026), Agência Brasil e Agência Gov (29/10/2026).
 
 #mei #pixmei #golpe #empreendedorismo #dividasempresariais"
-v3_info_642,v3_s04_car,carrossel,2026-11-04T20:45:00,info/s04_car_serasa_01.jpg|info/s04_car_serasa_02.jpg|info/s04_car_serasa_03.jpg|info/s04_car_serasa_04.jpg|info/s04_car_serasa_05.jpg,"O Brasil bateu recorde de empresas com conta atrasada: 9,3 milhões em agosto, segundo a Serasa Experian. São 14,3% a mais do que um ano antes, com R$ 244,4 bilhões em dívidas.
+v3_info_642,v3_s04_car,2026-11-04T20:45:00,carrossel,info/s04_car_serasa_01.jpg|info/s04_car_serasa_02.jpg|info/s04_car_serasa_03.jpg|info/s04_car_serasa_04.jpg|info/s04_car_serasa_05.jpg,"O Brasil bateu recorde de empresas com conta atrasada: 9,3 milhões em agosto, segundo a Serasa Experian. São 14,3% a mais do que um ano antes, com R$ 244,4 bilhões em dívidas.
 
 Quase todas são micro e pequenas: 8,8 milhões de CNPJs. Serviços e comércio concentram a maior parte, e São Paulo lidera o ranking, com mais de 3 milhões de empresas negativadas.
 
@@ -119,7 +119,7 @@ Especialista em dívidas empresariais
 #inadimplencia #serasa #dividasempresariais #pequenasempresas #gestaodepassivos
 
 Fonte: Serasa Experian, via CNN Brasil (21/10/2026), confirmado em Veja, Poder360, UOL e Estadão."
-v3_info_601,v3_s05_est,imagem,2026-11-05T11:45:00,info/s05_estatico_desenrola.jpg,"O governo vai comprar dívidas dos bancos. É a terceira fase do Desenrola.
+v3_info_601,v3_s05_est,2026-11-05T11:45:00,imagem,info/s05_estatico_desenrola.jpg,"O governo vai comprar dívidas dos bancos. É a terceira fase do Desenrola.
 
 Funciona assim: bancos e fundos oferecem carteiras de dívidas antigas, e a União compra com desconto mínimo de 90%. Segundo o ministro da Fazenda, Dario Durigan, podem ser apresentados até R$ 90 bilhões em dívidas. O leilão está previsto para novembro, com chance de ficar para o início de dezembro.
 
@@ -133,7 +133,7 @@ Especialista em dívidas empresariais
 #desenrola #dividas #renegociacao #mei #gestaodepassivos
 
 Fonte: Agência Brasil, 22/10/2026 (portaria publicada no Diário Oficial; fala do ministro em 21/10)."
-v3_rb11,v3_s05_reel,reel,2026-11-05T18:45:00,reels/s05_perdao_mei_desenrola.mp4,"Dívida de MEI vai sumir? Uma parte vai, e tem regra.
+v3_rb11,v3_s05_reel,2026-11-05T18:45:00,reel,reels/s05_perdao_mei_desenrola.mp4,"Dívida de MEI vai sumir? Uma parte vai, e tem regra.
 
 O ministro do Empreendedorismo, Paulo Pereira, explicou no Bom Dia, Ministro (29/10) o que muda com a Lei Complementar 238:
 
@@ -153,7 +153,7 @@ Especialista em dívidas empresariais
 Fontes: Canal Gov (Bom Dia, Ministro, 29/10/2026), PGFN (perguntas frequentes sobre o perdão do MEI) e Agência Brasil (22/10 e 29/10/2026).
 
 #mei #perdaodedividas #desenrola #dividasempresariais #empreendedorismo"
-v3_info_503,v3_s05_car,carrossel,2026-11-05T20:45:00,info/s05_car_endividado_risco_01.jpg|info/s05_car_endividado_risco_02.jpg|info/s05_car_endividado_risco_03.jpg|info/s05_car_endividado_risco_04.jpg|info/s05_car_endividado_risco_05.jpg,"Você sabe se está na lista de endividados de risco do Banco Central? O BC olha para quatro sinais, e basta ter dois deles:
+v3_info_503,v3_s05_car,2026-11-05T20:45:00,carrossel,info/s05_car_endividado_risco_01.jpg|info/s05_car_endividado_risco_02.jpg|info/s05_car_endividado_risco_03.jpg|info/s05_car_endividado_risco_04.jpg|info/s05_car_endividado_risco_05.jpg,"Você sabe se está na lista de endividados de risco do Banco Central? O BC olha para quatro sinais, e basta ter dois deles:
 
 1. Atraso de mais de 90 dias em alguma parcela
 2. Mais da metade da renda indo para dívidas
@@ -172,7 +172,7 @@ Especialista em dívidas empresariais
 #superendividamento #bancocentral #dividas #credito #gestaodepassivos
 
 Fontes: Agência Brasil (27/10/2026), Relatório de Estabilidade Financeira do BC; O Globo/Folha PE (27/10/2026) para a regra de 31/03/2027."
-v3_info_677,v3_s06_est,imagem,2026-11-06T11:45:00,info/s06_estatico_pl_dobro.jpg,"Um deputado quer colocar um teto nas dívidas com banco. O Projeto de Lei 5.684/2026, do deputado Paulo Teixeira (PT-SP), foi apresentado na Câmara na quarta-feira, dia 28.
+v3_info_677,v3_s06_est,2026-11-06T11:45:00,imagem,info/s06_estatico_pl_dobro.jpg,"Um deputado quer colocar um teto nas dívidas com banco. O Projeto de Lei 5.684/2026, do deputado Paulo Teixeira (PT-SP), foi apresentado na Câmara na quarta-feira, dia 28.
 
 Pela proposta, nas operações de crédito com pessoas físicas, tudo o que o banco cobra, somando juros, tarifas e encargos, não poderia passar do dobro do valor emprestado. Pegou R$ 1.000? O total cobrado ficaria em no máximo R$ 2.000. O texto também proíbe juros sobre juros, fora os casos que a lei já autoriza.
 
@@ -186,7 +186,7 @@ Especialista em dívidas empresariais
 #juros #dividas #projetodelei #direitobancario #gestaodepassivos
 
 Fontes: Câmara dos Deputados (dados abertos e texto integral do PL 5.684/2026, apresentado em 28/10/2026); Metrópoles e Brasil no Centro (29/10/2026)."
-v3_rg19,v3_s06_reel,reel,2026-11-06T18:45:00,reels/s06_bc_credito_empresas.mp4,"Seu banco anda mais exigente para liberar crédito para a sua empresa? Não é impressão.
+v3_rg19,v3_s06_reel,2026-11-06T18:45:00,reel,reels/s06_bc_credito_empresas.mp4,"Seu banco anda mais exigente para liberar crédito para a sua empresa? Não é impressão.
 
 No Relatório de Estabilidade Financeira divulgado em 27/10, o Banco Central mostrou que:
 • o crédito bancário para micro, pequenas e médias empresas desacelerou no 1º semestre de 2026
@@ -204,7 +204,7 @@ Especialista em dívidas empresariais
 Fonte: Banco Central do Brasil, Relatório de Estabilidade Financeira e coletiva de 27/10/2026 (diretor de Fiscalização, Ailton de Aquino).
 
 #creditoempresarial #bancocentral #pequenasempresas #dividasempresariais #gestaofinanceira"
-v3_info_603,v3_s06_car,carrossel,2026-11-06T20:45:00,info/s06_car_gigantes_01.jpg|info/s06_car_gigantes_02.jpg|info/s06_car_gigantes_03.jpg|info/s06_car_gigantes_04.jpg|info/s06_car_gigantes_05.jpg,"Raízen, Braskem, Casas Bahia, Oncoclínicas, GPA, Chilli Beans. Só em 2026, já são 13 grandes pedidos de recuperação judicial ou extrajudicial no Brasil.
+v3_info_603,v3_s06_car,2026-11-06T20:45:00,carrossel,info/s06_car_gigantes_01.jpg|info/s06_car_gigantes_02.jpg|info/s06_car_gigantes_03.jpg|info/s06_car_gigantes_04.jpg|info/s06_car_gigantes_05.jpg,"Raízen, Braskem, Casas Bahia, Oncoclínicas, GPA, Chilli Beans. Só em 2026, já são 13 grandes pedidos de recuperação judicial ou extrajudicial no Brasil.
 
 Os valores impressionam: a Raízen renegocia R$ 61,4 bilhões, a Braskem R$ 56 bilhões e a Casas Bahia R$ 17,3 bilhões.
 
@@ -220,7 +220,7 @@ Especialista em dívidas empresariais
 #recuperacaojudicial #recuperacaoextrajudicial #dividasempresariais #empresas #gestaodepassivos
 
 Fontes: g1 (31/10/2026, levantamento das recuperações de 2026); Exame, Valor, O Globo, UOL e Migalhas (valores e datas de Raízen, Braskem e Casas Bahia)."
-v3_info_547,v3_s07_est,imagem,2026-11-07T11:45:00,info/s07_estatico_renda_29.jpg,"De cada R$ 100 que as famílias brasileiras ganham, R$ 29 já vão para pagar parcelas de dívida. É o maior nível da história, segundo dados do Banco Central divulgados na quinta-feira, dia 29.
+v3_info_547,v3_s07_est,2026-11-07T11:45:00,imagem,info/s07_estatico_renda_29.jpg,"De cada R$ 100 que as famílias brasileiras ganham, R$ 29 já vão para pagar parcelas de dívida. É o maior nível da história, segundo dados do Banco Central divulgados na quinta-feira, dia 29.
 
 A dívida total com os bancos já equivale a 50,1% da renda de um ano inteiro. E a inadimplência das famílias no crédito livre chegou a 8,1% em setembro, também recorde.
 
@@ -234,7 +234,7 @@ Especialista em dívidas empresariais
 #endividamento #bancocentral #dividas #financaspessoais #gestaodepassivos
 
 Fontes: Banco Central (dados de 29/10/2026), via Reuters/UOL; inadimplência de 8,1% confirmada em Folha, Jornal do Comércio e Revista Oeste."
-v3_rb12,v3_s07_reel,reel,2026-11-07T18:45:00,reels/s07_serasa_selic_juros.mp4,"A Selic já caiu cinco vezes em 2026. Então por que o juro da sua dívida não caiu junto?
+v3_rb12,v3_s07_reel,2026-11-07T18:45:00,reel,reels/s07_serasa_selic_juros.mp4,"A Selic já caiu cinco vezes em 2026. Então por que o juro da sua dívida não caiu junto?
 
 A economista-chefe da Serasa Experian, Camila Abdelmalack, explicou em entrevista à Bloomberg Línea (17/09):
 • o crédito ""tem memória"": as dívidas antigas continuam carregando juros muito altos
@@ -252,7 +252,7 @@ Especialista em dívidas empresariais
 Fontes: Bloomberg Línea (entrevista com Camila Abdelmalack, 17/09/2026) e Banco Central do Brasil (nota de 29/10/2026).
 
 #selic #juros #inadimplencia #dividasempresariais #serasa"
-v3_info_554,v3_s07_car,carrossel,2026-11-07T20:45:00,info/s07_car_juros_empresas_01.jpg|info/s07_car_juros_empresas_02.jpg|info/s07_car_juros_empresas_03.jpg|info/s07_car_juros_empresas_04.jpg|info/s07_car_juros_empresas_05.jpg|info/s07_car_juros_empresas_06.jpg,"Quanto custa o dinheiro para a sua empresa hoje?
+v3_info_554,v3_s07_car,2026-11-07T20:45:00,carrossel,info/s07_car_juros_empresas_01.jpg|info/s07_car_juros_empresas_02.jpg|info/s07_car_juros_empresas_03.jpg|info/s07_car_juros_empresas_04.jpg|info/s07_car_juros_empresas_05.jpg|info/s07_car_juros_empresas_06.jpg,"Quanto custa o dinheiro para a sua empresa hoje?
 
 Segundo o Banco Central, em setembro o juro médio do crédito livre para empresas chegou a 24,4% ao ano. Subiu 0,4 ponto no mês, mesmo com a Selic em queda desde março.
 
@@ -272,7 +272,7 @@ Especialista em dívidas empresariais
 Fonte: Banco Central do Brasil, nota de estatísticas monetárias e de crédito (29/10/2026), e histórico de decisões do Copom.
 
 #capitaldegiro #jurosbancarios #creditoempresarial #dividasempresariais #selic"
-v3_n_car_prospera_mei_b,v3_n_car_prospera_mei_c,carrossel,2026-11-05T09:30:00,info/n_car_prospera_mei_01.jpg|info/n_car_prospera_mei_02.jpg|info/n_car_prospera_mei_03.jpg|info/n_car_prospera_mei_04.jpg|info/n_car_prospera_mei_05.jpg,"O presidente Lula sancionou o Prospera MEI. A lei perdoa a dívida do MEI com a União: a contribuição ao INSS que vem no DAS, em atraso até 13 de outubro, com multas e juros. ICMS e ISS ficam de fora. O perdão vale a partir de janeiro de 2027, e para mantê-lo é preciso pagar o DAS em dia nos seis primeiros meses de 2027.
+v3_n_car_prospera_mei_b,v3_n_car_prospera_mei_c,2026-11-05T09:30:00,carrossel,info/n_car_prospera_mei_01.jpg|info/n_car_prospera_mei_02.jpg|info/n_car_prospera_mei_03.jpg|info/n_car_prospera_mei_04.jpg|info/n_car_prospera_mei_05.jpg,"O presidente Lula sancionou o Prospera MEI. A lei perdoa a dívida do MEI com a União: a contribuição ao INSS que vem no DAS, em atraso até 13 de outubro, com multas e juros. ICMS e ISS ficam de fora. O perdão vale a partir de janeiro de 2027, e para mantê-lo é preciso pagar o DAS em dia nos seis primeiros meses de 2027.
 
 Só que a dívida com banco ficou de fora. Empréstimo, cartão, cheque especial e capital de giro continuam valendo. Para essas, o governo prevê leilões a partir de novembro, dentro do Desenrola 3.0, com desconto mínimo de 90% para o banco que quiser participar. Participar é escolha do banco.
 
@@ -284,7 +284,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #mei #prosperamei #dividas #desenrola #microempreendedor"
-v3_s04_est,v3_s04_est_b,imagem,2026-11-04T12:30:00,info/s04_estatico_copom.jpg,"O Copom anuncia hoje a nova taxa Selic. Ela está em 13,75% ao ano, depois de cinco cortes seguidos em 2026. Começou o ano em 15%.
+v3_s04_est,v3_s04_est_b,2026-11-04T12:30:00,imagem,info/s04_estatico_copom.jpg,"O Copom anuncia hoje a nova taxa Selic. Ela está em 13,75% ao ano, depois de cinco cortes seguidos em 2026. Começou o ano em 15%.
 
 Depois da eleição, o mercado passou a apostar que o Banco Central pode fazer uma pausa nos cortes.
 
@@ -298,7 +298,7 @@ Especialista em dívidas empresariais
 #selic #copom #juros #dividasempresariais #gestaodepassivos
 
 Fontes: Banco Central (histórico oficial da Selic); Estadão, Veja e Money Times (apostas na B3, 29-30/10)."
-v3_s05_est,v3_s05_est_b,imagem,2026-11-05T12:15:00,info/s05_estatico_desenrola.jpg,"O governo vai comprar dívidas dos bancos. É a terceira fase do Desenrola.
+v3_s05_est,v3_s05_est_b,2026-11-05T12:15:00,imagem,info/s05_estatico_desenrola.jpg,"O governo vai comprar dívidas dos bancos. É a terceira fase do Desenrola.
 
 Funciona assim: bancos e fundos oferecem carteiras de dívidas antigas, e a União compra com desconto mínimo de 90%. Segundo o ministro da Fazenda, Dario Durigan, podem ser apresentados até R$ 90 bilhões em dívidas. O leilão está previsto para novembro, com chance de ficar para o início de dezembro.
 
@@ -312,7 +312,7 @@ Especialista em dívidas empresariais
 #desenrola #dividas #renegociacao #mei #gestaodepassivos
 
 Fonte: Agência Brasil, 22/10/2026 (portaria publicada no Diário Oficial; fala do ministro em 21/10)."
-v3_n_galipolo_bc_2,v3_n_galipolo_bc_3,reel,2026-11-04T10:00:00,reels/n_galipolo_bc.mp4,"O presidente do Banco Central, Gabriel Galípolo, disse no dia 27 de outubro que o BC vai anunciar novas medidas ainda este ano para conter a oferta agressiva de crédito.
+v3_n_galipolo_bc_2,v3_n_galipolo_bc_3,2026-11-04T10:00:00,reel,reels/n_galipolo_bc.mp4,"O presidente do Banco Central, Gabriel Galípolo, disse no dia 27 de outubro que o BC vai anunciar novas medidas ainda este ano para conter a oferta agressiva de crédito.
 
 O motivo: 20,3 milhões de brasileiros já estão no que o BC chama de endividamento de risco. O foco são justamente as pessoas que vivem no rotativo do cartão e quem já está com parcelas atrasadas.
 
@@ -324,7 +324,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #bancocentral #endividamento #dividasempresariais #credito #gestaodepassivos"
-v3_s05_car,v3_s05_car_b,carrossel,2026-11-05T20:45:00,info/s05_car_endividado_risco_01.jpg|info/s05_car_endividado_risco_02.jpg|info/s05_car_endividado_risco_03.jpg|info/s05_car_endividado_risco_04.jpg|info/s05_car_endividado_risco_05.jpg,"Você sabe se está na lista de endividados de risco do Banco Central? O BC olha para quatro sinais, e basta ter dois deles:
+v3_s05_car,v3_s05_car_b,2026-11-05T20:45:00,carrossel,info/s05_car_endividado_risco_01.jpg|info/s05_car_endividado_risco_02.jpg|info/s05_car_endividado_risco_03.jpg|info/s05_car_endividado_risco_04.jpg|info/s05_car_endividado_risco_05.jpg,"Você sabe se está na lista de endividados de risco do Banco Central? O BC olha para quatro sinais, e basta ter dois deles:
 
 1. Atraso de mais de 90 dias em alguma parcela
 2. Mais da metade da renda indo para dívidas
@@ -343,7 +343,7 @@ Especialista em dívidas empresariais
 #endividamento #bancocentral #dividas #credito #gestaodepassivos
 
 Fontes: Agência Brasil (27/10/2026), Relatório de Estabilidade Financeira do BC; O Globo/Folha PE (27/10/2026) para a regra de 31/03/2027."
-v3_s08_reel,v3_s08_reel_b,reel,2026-11-08T18:45:00,reels/s08_bc_familias_v2.mp4,"O comprometimento de renda das famílias com dívidas está no pico da série histórica. Quem diz é o Banco Central.
+v3_s08_reel,v3_s08_reel_b,2026-11-08T18:45:00,reel,reels/s08_bc_familias_v2.mp4,"O comprometimento de renda das famílias com dívidas está no pico da série histórica. Quem diz é o Banco Central.
 
 Na coletiva do Relatório de Estabilidade Financeira (27/10), o diretor de Fiscalização, Ailton de Aquino, mostrou que:
 • a capacidade de pagamento das famílias segue desafiadora, principalmente para quem tem menor renda
@@ -361,7 +361,7 @@ Especialista em dívidas empresariais
 Fonte: Banco Central do Brasil, Relatório de Estabilidade Financeira e coletiva de 27/10/2026 (diretor de Fiscalização, Ailton de Aquino).
 
 #bancocentral #cartaodecredito #endividamento #dividas #juros"
-v3_s08_car,v3_s08_car_b,carrossel,2026-11-08T20:45:00,info/s08_car_bloqueio_01.jpg|info/s08_car_bloqueio_02.jpg|info/s08_car_bloqueio_03.jpg|info/s08_car_bloqueio_04.jpg|info/s08_car_bloqueio_05.jpg|info/s08_car_bloqueio_06.jpg,"Bloquearam a conta da sua empresa? O prazo para reagir é curto.
+v3_s08_car,v3_s08_car_b,2026-11-08T20:45:00,carrossel,info/s08_car_bloqueio_01.jpg|info/s08_car_bloqueio_02.jpg|info/s08_car_bloqueio_03.jpg|info/s08_car_bloqueio_04.jpg|info/s08_car_bloqueio_05.jpg|info/s08_car_bloqueio_06.jpg,"Bloquearam a conta da sua empresa? O prazo para reagir é curto.
 
 O CNJ informou em 29/10 que cerca de 2,6 milhões de ordens de bloqueio judicial precisam ser reavaliadas pelos tribunais. E o sistema que faz esses bloqueios, o Sisbajud, está ficando mais rápido: no novo modelo em teste, as ordens chegam aos bancos duas vezes por dia e o bloqueio pode durar até um ano.
 
@@ -380,7 +380,7 @@ Especialista em dívidas empresariais
 Fontes: Agência CNJ de Notícias (29/10/2026 e 11/05/2026) e Código de Processo Civil (arts. 854, 916 e 917).
 
 #execucao #bloqueiojudicial #sisbajud #dividasempresariais #gestaodepassivos"
-v3_n_galipolo_bc_3,v3_n_galipolo_bc_4,reel,2026-11-04T10:00:00,reels/n_galipolo_bc.mp4,"O presidente do Banco Central, Gabriel Galípolo, disse no dia 27 de outubro que o BC vai anunciar novas medidas ainda este ano para conter a oferta agressiva de crédito.
+v3_n_galipolo_bc_3,v3_n_galipolo_bc_4,2026-11-04T10:00:00,reel,reels/n_galipolo_bc.mp4,"O presidente do Banco Central, Gabriel Galípolo, disse no dia 27 de outubro que o BC vai anunciar novas medidas ainda este ano para conter a oferta agressiva de crédito.
 
 O motivo: 20,3 milhões de brasileiros já estão no que o BC chama de endividamento de risco. O foco são justamente as pessoas que vivem no rotativo do cartão e quem já está com parcelas atrasadas.
 
@@ -394,7 +394,7 @@ Especialista em dívidas empresariais
 Fontes: Banco Central do Brasil (coletiva do Relatório de Estabilidade Financeira, 27/10/2026) e Agência Brasil (27/10/2026); O Globo e Folha PE (27/10/2026) para a regra de 31/03/2027.
 
 #bancocentral #endividamento #dividasempresariais #credito #gestaodepassivos"
-v3_n_car_prospera_mei_c,v3_n_car_prospera_mei_d,carrossel,2026-11-05T09:30:00,info/n_car_prospera_mei_01.jpg|info/n_car_prospera_mei_02.jpg|info/n_car_prospera_mei_03.jpg|info/n_car_prospera_mei_04.jpg|info/n_car_prospera_mei_05.jpg,"O presidente Lula sancionou o Prospera MEI. A lei perdoa a dívida do MEI com a União: a contribuição ao INSS que vem no DAS, em atraso até 13 de outubro, com multas e juros. ICMS e ISS ficam de fora. O perdão vale a partir de janeiro de 2027, e para mantê-lo é preciso pagar o DAS em dia nos seis primeiros meses de 2027.
+v3_n_car_prospera_mei_c,v3_n_car_prospera_mei_d,2026-11-05T09:30:00,carrossel,info/n_car_prospera_mei_01.jpg|info/n_car_prospera_mei_02.jpg|info/n_car_prospera_mei_03.jpg|info/n_car_prospera_mei_04.jpg|info/n_car_prospera_mei_05.jpg,"O presidente Lula sancionou o Prospera MEI. A lei perdoa a dívida do MEI com a União: a contribuição ao INSS que vem no DAS, em atraso até 13 de outubro, com multas e juros. ICMS e ISS ficam de fora. O perdão vale a partir de janeiro de 2027, e para mantê-lo é preciso pagar o DAS em dia nos seis primeiros meses de 2027.
 
 Só que a dívida com banco ficou de fora. Empréstimo, cartão, cheque especial e capital de giro continuam valendo. Para essas, o governo prevê leilões a partir de novembro, dentro do Desenrola 3.0, com desconto mínimo de 90% para o banco que quiser participar. Participar é escolha do banco.
 
@@ -408,7 +408,7 @@ Especialista em dívidas empresariais
 Fontes: Agência Brasil (21, 22 e 29/10/2026), PGFN (perguntas frequentes sobre o perdão do MEI) e Canal Gov (Bom Dia, Ministro, 29/10/2026).
 
 #mei #prosperamei #dividas #desenrola #microempreendedor"
-v3_x1911_info_617,ia_l1_1911_car_caderno,carrossel,2026-11-19T12:15:00,ia/l1_caderno_01.jpg|ia/l1_caderno_02.jpg|ia/l1_caderno_03.jpg|ia/l1_caderno_04.jpg|ia/l1_caderno_05.jpg|ia/l1_caderno_06.jpg|ia/l1_caderno_07.jpg|ia/l1_caderno_08.jpg|ia/l1_caderno_09.jpg,"Antes de pedir a primeira peça ao Claude, vale gastar alguns minutos na configuração. Sem isso, cada conversa começa do zero e a resposta vem genérica.
+v3_x1911_info_617,ia_l1_1911_car_caderno,2026-11-19T12:15:00,carrossel,ia/l1_caderno_01.jpg|ia/l1_caderno_02.jpg|ia/l1_caderno_03.jpg|ia/l1_caderno_04.jpg|ia/l1_caderno_05.jpg|ia/l1_caderno_06.jpg|ia/l1_caderno_07.jpg|ia/l1_caderno_08.jpg|ia/l1_caderno_09.jpg,"Antes de pedir a primeira peça ao Claude, vale gastar alguns minutos na configuração. Sem isso, cada conversa começa do zero e a resposta vem genérica.
 
 No carrossel estão os 6 ajustes que eu faço: projeto por cliente, instruções, documentos no Contexto, skills, conectores e a escolha de modelo e esforço. Os nomes dos menus são das telas de novembro de 2026 e podem mudar.
 
@@ -420,7 +420,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #inteligenciaartificial #claudeai #advocacia #advogados #direitodigital"
-v3_x1911_tw_496,ia_l1_1911_reel,reel,2026-11-19T19:30:00,ia/l1_motion_dia1.mp4,"Três ajustes antes de pedir qualquer peça: projeto por cliente, instruções do projeto e documentos do caso no Contexto. Com isso, cada conversa já começa sabendo do caso.
+v3_x1911_tw_496,ia_l1_1911_reel,2026-11-19T19:30:00,reel,ia/l1_motion_dia1.mp4,"Três ajustes antes de pedir qualquer peça: projeto por cliente, instruções do projeto e documentos do caso no Contexto. Com isso, cada conversa já começa sabendo do caso.
 
 O resultado continua sendo um rascunho: a revisão é sua.
 
@@ -430,7 +430,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #claudeai #inteligenciaartificial #advocacia #produtividade #advogados"
-v3_x1911_rb16,ia_l1_1911_post,imagem,2026-11-19T20:45:00,ia/l1_post_dia1.jpg,"Uma pesquisa da FGV Direito SP com 495 profissionais mostrou que 8 em cada 10 já usam IA com frequência no trabalho. 58% usam todos os dias, mas só 20% das organizações têm regras formais de uso.
+v3_x1911_rb16,ia_l1_1911_post,2026-11-19T20:45:00,imagem,ia/l1_post_dia1.jpg,"Uma pesquisa da FGV Direito SP com 495 profissionais mostrou que 8 em cada 10 já usam IA com frequência no trabalho. 58% usam todos os dias, mas só 20% das organizações têm regras formais de uso.
 
 A pergunta que fica: quem confere o que a IA escreveu? No escritório, essa conferência precisa ter dono e método.
 
@@ -440,8 +440,8 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #inteligenciaartificial #advocacia #direito #pesquisa #advogados"
-v3_x1911_info_645,v3_x1911_info_645_cancelado,,2026-11-01T00:00:00,info/info_645.jpg,(cancelado: dia de posts de IA)
-v3_x2011_info_638,ia_l1_2011_car_cet,carrossel,2026-11-20T12:15:00,ia/l1_cet_01.jpg|ia/l1_cet_02.jpg|ia/l1_cet_03.jpg|ia/l1_cet_04.jpg|ia/l1_cet_05.jpg|ia/l1_cet_06.jpg|ia/l1_cet_07.jpg|ia/l1_cet_08.jpg|ia/l1_cet_09.jpg,"Dá para comparar o juro de uma CCB com a taxa que o mesmo banco cobrava na mesma semana. O Banco Central publica esses dados de graça, por modalidade e por instituição.
+v3_x1911_info_645,v3_x1911_info_645_cancelado,2026-11-01T00:00:00,,info/info_645.jpg,(cancelado: dia de posts de IA)
+v3_x2011_info_638,ia_l1_2011_car_cet,2026-11-20T12:15:00,carrossel,ia/l1_cet_01.jpg|ia/l1_cet_02.jpg|ia/l1_cet_03.jpg|ia/l1_cet_04.jpg|ia/l1_cet_05.jpg|ia/l1_cet_06.jpg|ia/l1_cet_07.jpg|ia/l1_cet_08.jpg|ia/l1_cet_09.jpg,"Dá para comparar o juro de uma CCB com a taxa que o mesmo banco cobrava na mesma semana. O Banco Central publica esses dados de graça, por modalidade e por instituição.
 
 No carrossel: como achar a modalidade e a semana no site do Bacen, baixar o relatório e pedir ao Claude a comparação, com a página de cada dado.
 
@@ -455,7 +455,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #direitobancario #juros #bancocentral #claudeai #advocacia"
-v3_x2011_tw_497,ia_l1_2011_reel,reel,2026-11-20T19:30:00,ia/l1_motion_dia2.mp4,"""Analise esse contrato"" quase sempre gera resposta de manual. O mesmo pedido, em 5 partes, muda o resultado: quem você é, o que quer, o formato, o limite e o que fazer depois.
+v3_x2011_tw_497,ia_l1_2011_reel,2026-11-20T19:30:00,reel,ia/l1_motion_dia2.mp4,"""Analise esse contrato"" quase sempre gera resposta de manual. O mesmo pedido, em 5 partes, muda o resultado: quem você é, o que quer, o formato, o limite e o que fazer depois.
 
 Teste com um contrato de dados fictícios antes de usar com cliente.
 
@@ -465,7 +465,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #claudeai #prompt #inteligenciaartificial #advocacia #contratos"
-v3_x2011_rg12,ia_l1_2011_post,imagem,2026-11-20T20:45:00,ia/l1_post_dia2.jpg,"O problema quase nunca é a IA. É o pedido.
+v3_x2011_rg12,ia_l1_2011_post,2026-11-20T20:45:00,imagem,ia/l1_post_dia2.jpg,"O problema quase nunca é a IA. É o pedido.
 
 Quando você diz quem é, o que quer, em que formato e qual o limite, a resposta deixa de ser genérica. E pedir ""não informado"" quando o dado não existe evita número inventado.
 
@@ -475,8 +475,8 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #inteligenciaartificial #claudeai #advocacia #prompt #advogados"
-v3_x2011_info_685,v3_x2011_info_685_cancelado,,2026-11-01T00:00:00,info/info_685.jpg,(cancelado: dia de posts de IA)
-v3_x2111_info_633,ia_l1_2111_car_prazos,carrossel,2026-11-21T12:15:00,ia/l1_prazos_01.jpg|ia/l1_prazos_02.jpg|ia/l1_prazos_03.jpg|ia/l1_prazos_04.jpg|ia/l1_prazos_05.jpg|ia/l1_prazos_06.jpg|ia/l1_prazos_07.jpg|ia/l1_prazos_08.jpg,"As intimações publicadas no Diário de Justiça Eletrônico Nacional (DJEN) podem ser consultadas de graça pelo número da OAB, no site Comunica PJe, do CNJ.
+v3_x2011_info_685,v3_x2011_info_685_cancelado,2026-11-01T00:00:00,,info/info_685.jpg,(cancelado: dia de posts de IA)
+v3_x2111_info_633,ia_l1_2111_car_prazos,2026-11-21T12:15:00,carrossel,ia/l1_prazos_01.jpg|ia/l1_prazos_02.jpg|ia/l1_prazos_03.jpg|ia/l1_prazos_04.jpg|ia/l1_prazos_05.jpg|ia/l1_prazos_06.jpg|ia/l1_prazos_07.jpg|ia/l1_prazos_08.jpg,"As intimações publicadas no Diário de Justiça Eletrônico Nacional (DJEN) podem ser consultadas de graça pelo número da OAB, no site Comunica PJe, do CNJ.
 
 No carrossel: como buscar, copiar as comunicações e pedir ao Claude uma tabela com disponibilização, publicação, início do prazo e providência. Pela lei, a publicação conta no 1º dia útil seguinte à disponibilização, e o prazo começa no 1º dia útil seguinte à publicação.
 
@@ -490,7 +490,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #prazos #advocacia #cnj #claudeai #advogados"
-v3_x2111_tw_498,ia_l1_2111_reel,reel,2026-11-21T19:30:00,ia/l1_motion_dia3.mp4,"Dez contratos, cinco bancos e uma tarde copiando números para a planilha. Com o pedido certo, o Claude monta a tabela com uma linha por contrato e a página de cada dado. A tarde que sobra vai para conferir.
+v3_x2111_tw_498,ia_l1_2111_reel,2026-11-21T19:30:00,reel,ia/l1_motion_dia3.mp4,"Dez contratos, cinco bancos e uma tarde copiando números para a planilha. Com o pedido certo, o Claude monta a tabela com uma linha por contrato e a página de cada dado. A tarde que sobra vai para conferir.
 
 Salva este vídeo e testa com dados fictícios.
 
@@ -498,7 +498,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #direitobancario #claudeai #inteligenciaartificial #advocacia #produtividade"
-v3_x2111_rb22,ia_l1_2111_post,imagem,2026-11-21T20:45:00,ia/l1_post_dia3.jpg,"Jurisprudência que veio da IA passa por 4 conferências antes de entrar na peça: o processo existe, o julgado diz o que a IA disse, o entendimento ainda vale e a citação é literal, do inteiro teor oficial.
+v3_x2111_rb22,ia_l1_2111_post,2026-11-21T20:45:00,imagem,ia/l1_post_dia3.jpg,"Jurisprudência que veio da IA passa por 4 conferências antes de entrar na peça: o processo existe, o julgado diz o que a IA disse, o entendimento ainda vale e a citação é literal, do inteiro teor oficial.
 
 A IA ajuda a achar o caminho. Quem confirma é a fonte oficial.
 
@@ -506,8 +506,8 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #jurisprudencia #inteligenciaartificial #advocacia #direito #advogados"
-v3_x2111_info_680,v3_x2111_info_680_cancelado,,2026-11-01T00:00:00,info/info_680.jpg,(cancelado: dia de posts de IA)
-v3_ia_1911_car_caderno,v3_ia_d1_car,carrossel,2026-11-20T12:15:00,ia/l1_caderno_01.jpg|ia/l1_caderno_02.jpg|ia/l1_caderno_03.jpg|ia/l1_caderno_04.jpg|ia/l1_caderno_05.jpg|ia/l1_caderno_06.jpg|ia/l1_caderno_07.jpg|ia/l1_caderno_08.jpg|ia/l1_caderno_09.jpg,"Antes de pedir a primeira peça ao Claude, vale gastar alguns minutos na configuração. Sem isso, cada conversa começa do zero e a resposta vem genérica.
+v3_x2111_info_680,v3_x2111_info_680_cancelado,2026-11-01T00:00:00,,info/info_680.jpg,(cancelado: dia de posts de IA)
+v3_ia_1911_car_caderno,v3_ia_d1_car,2026-11-20T12:15:00,carrossel,ia/l1_caderno_01.jpg|ia/l1_caderno_02.jpg|ia/l1_caderno_03.jpg|ia/l1_caderno_04.jpg|ia/l1_caderno_05.jpg|ia/l1_caderno_06.jpg|ia/l1_caderno_07.jpg|ia/l1_caderno_08.jpg|ia/l1_caderno_09.jpg,"Antes de pedir a primeira peça ao Claude, vale gastar alguns minutos na configuração. Sem isso, cada conversa começa do zero e a resposta vem genérica.
 
 No carrossel estão os 6 ajustes que eu faço: projeto por cliente, instruções, documentos no Contexto, skills, conectores e a escolha de modelo e esforço. Os nomes dos menus são das telas de novembro de 2026 e podem mudar.
 
@@ -519,7 +519,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #inteligenciaartificial #claudeai #advocacia #advogados #direitodigital"
-v3_ia_1911_reel,v3_ia_d1_reel,reel,2026-11-20T19:30:00,ia/l1_motion_dia1.mp4,"Três ajustes antes de pedir qualquer peça: projeto por cliente, instruções do projeto e documentos do caso no Contexto. Com isso, cada conversa já começa sabendo do caso.
+v3_ia_1911_reel,v3_ia_d1_reel,2026-11-20T19:30:00,reel,ia/l1_motion_dia1.mp4,"Três ajustes antes de pedir qualquer peça: projeto por cliente, instruções do projeto e documentos do caso no Contexto. Com isso, cada conversa já começa sabendo do caso.
 
 O resultado continua sendo um rascunho: a revisão é sua.
 
@@ -529,7 +529,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #claudeai #inteligenciaartificial #advocacia #produtividade #advogados"
-v3_ia_1911_post,v3_ia_d1_post,imagem,2026-11-20T20:45:00,ia/l1_post_dia1.jpg,"Uma pesquisa da FGV Direito SP com 495 profissionais mostrou que 8 em cada 10 já usam IA com frequência no trabalho. 58% usam todos os dias, mas só 20% das organizações têm regras formais de uso.
+v3_ia_1911_post,v3_ia_d1_post,2026-11-20T20:45:00,imagem,ia/l1_post_dia1.jpg,"Uma pesquisa da FGV Direito SP com 495 profissionais mostrou que 8 em cada 10 já usam IA com frequência no trabalho. 58% usam todos os dias, mas só 20% das organizações têm regras formais de uso.
 
 A pergunta que fica: quem confere o que a IA escreveu? No escritório, essa conferência precisa ter dono e método.
 
@@ -539,7 +539,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #inteligenciaartificial #advocacia #direito #pesquisa #advogados"
-v3_ia_2011_car_cet,v3_ia_d2_car,carrossel,2026-11-21T12:15:00,ia/l1_cet_01.jpg|ia/l1_cet_02.jpg|ia/l1_cet_03.jpg|ia/l1_cet_04.jpg|ia/l1_cet_05.jpg|ia/l1_cet_06.jpg|ia/l1_cet_07.jpg|ia/l1_cet_08.jpg|ia/l1_cet_09.jpg,"Dá para comparar o juro de uma CCB com a taxa que o mesmo banco cobrava na mesma semana. O Banco Central publica esses dados de graça, por modalidade e por instituição.
+v3_ia_2011_car_cet,v3_ia_d2_car,2026-11-21T12:15:00,carrossel,ia/l1_cet_01.jpg|ia/l1_cet_02.jpg|ia/l1_cet_03.jpg|ia/l1_cet_04.jpg|ia/l1_cet_05.jpg|ia/l1_cet_06.jpg|ia/l1_cet_07.jpg|ia/l1_cet_08.jpg|ia/l1_cet_09.jpg,"Dá para comparar o juro de uma CCB com a taxa que o mesmo banco cobrava na mesma semana. O Banco Central publica esses dados de graça, por modalidade e por instituição.
 
 No carrossel: como achar a modalidade e a semana no site do Bacen, baixar o relatório e pedir ao Claude a comparação, com a página de cada dado.
 
@@ -553,7 +553,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #direitobancario #juros #bancocentral #claudeai #advocacia"
-v3_ia_2011_reel,v3_ia_d2_reel,reel,2026-11-21T19:30:00,ia/l1_motion_dia2.mp4,"""Analise esse contrato"" quase sempre gera resposta de manual. O mesmo pedido, em 5 partes, muda o resultado: quem você é, o que quer, o formato, o limite e o que fazer depois.
+v3_ia_2011_reel,v3_ia_d2_reel,2026-11-21T19:30:00,reel,ia/l1_motion_dia2.mp4,"""Analise esse contrato"" quase sempre gera resposta de manual. O mesmo pedido, em 5 partes, muda o resultado: quem você é, o que quer, o formato, o limite e o que fazer depois.
 
 Teste com um contrato de dados fictícios antes de usar com cliente.
 
@@ -563,7 +563,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #claudeai #prompt #inteligenciaartificial #advocacia #contratos"
-v3_ia_2011_post,v3_ia_d2_post,imagem,2026-11-21T20:45:00,ia/l1_post_dia2.jpg,"O problema quase nunca é a IA. É o pedido.
+v3_ia_2011_post,v3_ia_d2_post,2026-11-21T20:45:00,imagem,ia/l1_post_dia2.jpg,"O problema quase nunca é a IA. É o pedido.
 
 Quando você diz quem é, o que quer, em que formato e qual o limite, a resposta deixa de ser genérica. E pedir ""não informado"" quando o dado não existe evita número inventado.
 
@@ -573,7 +573,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #inteligenciaartificial #claudeai #advocacia #prompt #advogados"
-v3_ia_2111_car_prazos,v3_ia_d3_car,carrossel,2026-11-22T12:15:00,ia/l1_prazos_01.jpg|ia/l1_prazos_02.jpg|ia/l1_prazos_03.jpg|ia/l1_prazos_04.jpg|ia/l1_prazos_05.jpg|ia/l1_prazos_06.jpg|ia/l1_prazos_07.jpg|ia/l1_prazos_08.jpg,"As intimações publicadas no Diário de Justiça Eletrônico Nacional (DJEN) podem ser consultadas de graça pelo número da OAB, no site Comunica PJe, do CNJ.
+v3_ia_2111_car_prazos,v3_ia_d3_car,2026-11-22T12:15:00,carrossel,ia/l1_prazos_01.jpg|ia/l1_prazos_02.jpg|ia/l1_prazos_03.jpg|ia/l1_prazos_04.jpg|ia/l1_prazos_05.jpg|ia/l1_prazos_06.jpg|ia/l1_prazos_07.jpg|ia/l1_prazos_08.jpg,"As intimações publicadas no Diário de Justiça Eletrônico Nacional (DJEN) podem ser consultadas de graça pelo número da OAB, no site Comunica PJe, do CNJ.
 
 No carrossel: como buscar, copiar as comunicações e pedir ao Claude uma tabela com disponibilização, publicação, início do prazo e providência. Pela lei, a publicação conta no 1º dia útil seguinte à disponibilização, e o prazo começa no 1º dia útil seguinte à publicação.
 
@@ -587,7 +587,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #prazos #advocacia #cnj #claudeai #advogados"
-v3_ia_2111_reel,v3_ia_d3_reel,reel,2026-11-22T19:30:00,ia/l1_motion_dia3.mp4,"Dez contratos, cinco bancos e uma tarde copiando números para a planilha. Com o pedido certo, o Claude monta a tabela com uma linha por contrato e a página de cada dado. A tarde que sobra vai para conferir.
+v3_ia_2111_reel,v3_ia_d3_reel,2026-11-22T19:30:00,reel,ia/l1_motion_dia3.mp4,"Dez contratos, cinco bancos e uma tarde copiando números para a planilha. Com o pedido certo, o Claude monta a tabela com uma linha por contrato e a página de cada dado. A tarde que sobra vai para conferir.
 
 Salva este vídeo e testa com dados fictícios.
 
@@ -595,7 +595,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #direitobancario #claudeai #inteligenciaartificial #advocacia #produtividade"
-v3_ia_2111_post,v3_ia_d3_post,imagem,2026-11-22T20:45:00,ia/l1_post_dia3.jpg,"Jurisprudência que veio da IA passa por 4 conferências antes de entrar na peça: o processo existe, o julgado diz o que a IA disse, o entendimento ainda vale e a citação é literal, do inteiro teor oficial.
+v3_ia_2111_post,v3_ia_d3_post,2026-11-22T20:45:00,imagem,ia/l1_post_dia3.jpg,"Jurisprudência que veio da IA passa por 4 conferências antes de entrar na peça: o processo existe, o julgado diz o que a IA disse, o entendimento ainda vale e a citação é literal, do inteiro teor oficial.
 
 A IA ajuda a achar o caminho. Quem confirma é a fonte oficial.
 
@@ -603,11 +603,11 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #jurisprudencia #inteligenciaartificial #advocacia #direito #advogados"
-v3_x2211_info_712,v3_x2211_info_712_cancelado,,2026-11-01T00:00:00,info/info_712.jpg,(cancelado: só posts de IA a partir de 20/11)
-v3_x2211_tw_494,v3_x2211_tw_494_cancelado,,2026-11-01T00:00:00,info/tw_494.jpg,(cancelado: só posts de IA a partir de 20/11)
-v3_x2211_rg16,v3_x2211_rg16_cancelado,,2026-11-01T00:00:00,info/rg16.jpg,(cancelado: só posts de IA a partir de 20/11)
-v3_x2211_info_687,v3_x2211_info_687_cancelado,,2026-11-01T00:00:00,info/info_687.jpg,(cancelado: só posts de IA a partir de 20/11)
-v3_ia_d9_reel,v3_ia_d9_reel,reel,2026-12-01T19:30:00,ia/l3_motion_diabo.mp4|ia/l3_motion_diabo_capa.jpg,"O juiz e a parte contrária vão procurar o ponto fraco da sua peça. Melhor você achar antes.
+v3_x2211_info_712,v3_x2211_info_712_cancelado,2026-11-01T00:00:00,,info/info_712.jpg,(cancelado: só posts de IA a partir de 20/11)
+v3_x2211_tw_494,v3_x2211_tw_494_cancelado,2026-11-01T00:00:00,,info/tw_494.jpg,(cancelado: só posts de IA a partir de 20/11)
+v3_x2211_rg16,v3_x2211_rg16_cancelado,2026-11-01T00:00:00,,info/rg16.jpg,(cancelado: só posts de IA a partir de 20/11)
+v3_x2211_info_687,v3_x2211_info_687_cancelado,2026-11-01T00:00:00,,info/info_687.jpg,(cancelado: só posts de IA a partir de 20/11)
+v3_ia_d9_reel,v3_ia_d9_reel,2026-12-01T19:30:00,reel,ia/l3_motion_diabo.mp4|ia/l3_motion_diabo_capa.jpg,"O juiz e a parte contrária vão procurar o ponto fraco da sua peça. Melhor você achar antes.
 
 Comenta DIABO que eu te mando no direct a skill advogado-do-diabo e o PDF de instalação.
 
@@ -617,7 +617,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #claudeai #advocacia #protocolo #inteligenciaartificial #advogados"
-v3_ia_d9_post,v3_ia_d9_post,imagem,2026-12-01T12:15:00,ia/l3_diabo_post_01.jpg,"Quatro perguntas que eu faço à peça antes de protocolar: o pedido decorre da causa de pedir? Cada fato tem prova nos autos? Os números batem do início ao fim? A tese contrária foi enfrentada?
+v3_ia_d9_post,v3_ia_d9_post,2026-12-01T12:15:00,imagem,ia/l3_diabo_post_01.jpg,"Quatro perguntas que eu faço à peça antes de protocolar: o pedido decorre da causa de pedir? Cada fato tem prova nos autos? Os números batem do início ao fim? A tese contrária foi enfrentada?
 
 Comenta DIABO que eu te mando a skill que faz essa revisão com o Claude.
 
@@ -625,7 +625,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #advocacia #peticao #processocivil #claudeai #advogados"
-v3_ia_d9_reel_teste,v3_ia_d9_reel_teste,reel_teste,2026-12-08T11:30:00,ia/l3_motion_diabo.mp4|ia/l3_motion_diabo_capa.jpg,"O juiz e a parte contrária vão procurar o ponto fraco da sua peça. Melhor você achar antes.
+v3_ia_d9_reel_teste,v3_ia_d9_reel_teste,2026-12-08T11:30:00,reel_teste,ia/l3_motion_diabo.mp4|ia/l3_motion_diabo_capa.jpg,"O juiz e a parte contrária vão procurar o ponto fraco da sua peça. Melhor você achar antes.
 
 Comenta DIABO que eu te mando no direct a skill advogado-do-diabo e o PDF de instalação.
 
@@ -635,7 +635,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #claudeai #advocacia #protocolo #inteligenciaartificial #advogados"
-v3_ia_d10_car,v3_ia_d10_car,carrossel,2026-12-02T12:15:00,ia/l3_cliente_01.jpg|ia/l3_cliente_02.jpg|ia/l3_cliente_03.jpg|ia/l3_cliente_04.jpg|ia/l3_cliente_05.jpg|ia/l3_cliente_06.jpg|ia/l3_cliente_07.jpg,"O cliente não precisa entender o processo. Precisa entender o que mudou para ele.
+v3_ia_d10_car,v3_ia_d10_car,2026-12-02T12:15:00,carrossel,ia/l3_cliente_01.jpg|ia/l3_cliente_02.jpg|ia/l3_cliente_03.jpg|ia/l3_cliente_04.jpg|ia/l3_cliente_05.jpg|ia/l3_cliente_06.jpg|ia/l3_cliente_07.jpg,"O cliente não precisa entender o processo. Precisa entender o que mudou para ele.
 
 No carrossel, o pedido que eu uso para o Claude transformar decisão, despacho ou intimação em mensagem de WhatsApp, em linguagem simples e sem prometer resultado. Você revisa antes de enviar.
 
@@ -647,7 +647,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #advocacia #atendimento #claudeai #inteligenciaartificial #advogados"
-v3_ia_d10_reel,v3_ia_d10_reel,reel,2026-12-02T19:30:00,ia/l3_motion_cliente.mp4|ia/l3_motion_cliente_capa.jpg,"“Defiro parcialmente a tutela.” O cliente leu e ligou três vezes. Um pedido resolve a tradução.
+v3_ia_d10_reel,v3_ia_d10_reel,2026-12-02T19:30:00,reel,ia/l3_motion_cliente.mp4|ia/l3_motion_cliente_capa.jpg,"“Defiro parcialmente a tutela.” O cliente leu e ligou três vezes. Um pedido resolve a tradução.
 
 Comenta CLIENTE que eu te mando no direct os 10 pedidos de atendimento.
 
@@ -657,7 +657,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #advocacia #atendimento #claudeai #whatsapp #advogados"
-v3_ia_d10_post,v3_ia_d10_post,imagem,2026-12-02T20:45:00,ia/l3_cliente_post_01.jpg,"Três frases que confundem o cliente: concluso para decisão (o processo está com o juiz), intime-se para réplica (agora é a nossa vez) e trânsito em julgado (não cabe mais recurso).
+v3_ia_d10_post,v3_ia_d10_post,2026-12-02T20:45:00,imagem,ia/l3_cliente_post_01.jpg,"Três frases que confundem o cliente: concluso para decisão (o processo está com o juiz), intime-se para réplica (agora é a nossa vez) e trânsito em julgado (não cabe mais recurso).
 
 Comenta CLIENTE que eu te mando os 10 pedidos que uso para explicar decisões.
 
@@ -665,7 +665,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #advocacia #atendimento #processocivil #advogados #claudeai"
-v3_ia_d10_reel_teste,v3_ia_d10_reel_teste,reel_teste,2026-12-09T11:30:00,ia/l3_motion_cliente.mp4|ia/l3_motion_cliente_capa.jpg,"“Defiro parcialmente a tutela.” O cliente leu e ligou três vezes. Um pedido resolve a tradução.
+v3_ia_d10_reel_teste,v3_ia_d10_reel_teste,2026-12-09T11:30:00,reel_teste,ia/l3_motion_cliente.mp4|ia/l3_motion_cliente_capa.jpg,"“Defiro parcialmente a tutela.” O cliente leu e ligou três vezes. Um pedido resolve a tradução.
 
 Comenta CLIENTE que eu te mando no direct os 10 pedidos de atendimento.
 
@@ -675,7 +675,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #advocacia #atendimento #claudeai #whatsapp #advogados"
-v3_ia_d11_car,v3_ia_d11_car,carrossel,2026-12-03T12:15:00,ia/l3_agenda_01.jpg|ia/l3_agenda_02.jpg|ia/l3_agenda_03.jpg|ia/l3_agenda_04.jpg|ia/l3_agenda_05.jpg|ia/l3_agenda_06.jpg|ia/l3_agenda_07.jpg,"Segunda às 8h, a semana já organizada: audiências por dia, e-mails que pedem resposta e pendências por cliente.
+v3_ia_d11_car,v3_ia_d11_car,2026-12-03T12:15:00,carrossel,ia/l3_agenda_01.jpg|ia/l3_agenda_02.jpg|ia/l3_agenda_03.jpg|ia/l3_agenda_04.jpg|ia/l3_agenda_05.jpg|ia/l3_agenda_06.jpg|ia/l3_agenda_07.jpg,"Segunda às 8h, a semana já organizada: audiências por dia, e-mails que pedem resposta e pendências por cliente.
 
 É uma tarefa agendada do Claude, no Cowork, que lê a agenda e os e-mails conectados. No carrossel, como conectar e o texto da tarefa. Recurso dos planos pagos.
 
@@ -689,7 +689,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #claudeai #produtividade #advocacia #inteligenciaartificial #advogados"
-v3_ia_d11_reel,v3_ia_d11_reel,reel,2026-12-03T19:30:00,ia/l3_motion_agenda.mp4|ia/l3_motion_agenda_capa.jpg,"Segunda, 8h. A semana já está pronta no Claude, sem você abrir agenda nem e-mail.
+v3_ia_d11_reel,v3_ia_d11_reel,2026-12-03T19:30:00,reel,ia/l3_motion_agenda.mp4|ia/l3_motion_agenda_capa.jpg,"Segunda, 8h. A semana já está pronta no Claude, sem você abrir agenda nem e-mail.
 
 Comenta AGENDA que eu te mando no direct a tarefa pronta.
 
@@ -699,7 +699,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #claudeai #produtividade #advocacia #rotina #advogados"
-v3_ia_d11_post,v3_ia_d11_post,imagem,2026-12-03T20:45:00,ia/l3_agenda_post_01.jpg,"Conector não é para ligar tudo. Agenda eu ligo. E-mail, só a conta do escritório. Drive inteiro, não: organizo por pasta de cliente e peço só a pasta do caso.
+v3_ia_d11_post,v3_ia_d11_post,2026-12-03T20:45:00,imagem,ia/l3_agenda_post_01.jpg,"Conector não é para ligar tudo. Agenda eu ligo. E-mail, só a conta do escritório. Drive inteiro, não: organizo por pasta de cliente e peço só a pasta do caso.
 
 Comenta AGENDA que eu te mando a tarefa do resumo da semana.
 
@@ -707,7 +707,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #claudeai #lgpd #advocacia #produtividade #advogados"
-v3_ia_d11_reel_teste,v3_ia_d11_reel_teste,reel_teste,2026-12-10T11:30:00,ia/l3_motion_agenda.mp4|ia/l3_motion_agenda_capa.jpg,"Segunda, 8h. A semana já está pronta no Claude, sem você abrir agenda nem e-mail.
+v3_ia_d11_reel_teste,v3_ia_d11_reel_teste,2026-12-10T11:30:00,reel_teste,ia/l3_motion_agenda.mp4|ia/l3_motion_agenda_capa.jpg,"Segunda, 8h. A semana já está pronta no Claude, sem você abrir agenda nem e-mail.
 
 Comenta AGENDA que eu te mando no direct a tarefa pronta.
 
@@ -717,7 +717,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #claudeai #produtividade #advocacia #rotina #advogados"
-v3_ia_d12_car,v3_ia_d12_car,carrossel,2026-12-04T12:15:00,ia/l3_drive_01.jpg|ia/l3_drive_02.jpg|ia/l3_drive_03.jpg|ia/l3_drive_04.jpg|ia/l3_drive_05.jpg|ia/l3_drive_06.jpg|ia/l3_drive_07.jpg,"Cliente na linha e o aditivo perdido entre 40 PDFs.
+v3_ia_d12_car,v3_ia_d12_car,2026-12-04T12:15:00,carrossel,ia/l3_drive_01.jpg|ia/l3_drive_02.jpg|ia/l3_drive_03.jpg|ia/l3_drive_04.jpg|ia/l3_drive_05.jpg|ia/l3_drive_06.jpg|ia/l3_drive_07.jpg,"Cliente na linha e o aditivo perdido entre 40 PDFs.
 
 Com o Google Drive conectado ao Claude, você pergunta como falaria e ele acha o arquivo e responde com o dado e a página. No carrossel, como conectar e o pedido.
 
@@ -731,7 +731,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #claudeai #googledrive #advocacia #lgpd #advogados"
-v3_ia_d12_reel,v3_ia_d12_reel,reel,2026-12-04T19:30:00,ia/l3_motion_drive.mp4|ia/l3_motion_drive_capa.jpg,"Em vez de abrir 40 PDFs, pergunte ao Claude. Com o Drive conectado, ele acha o arquivo e mostra a página.
+v3_ia_d12_reel,v3_ia_d12_reel,2026-12-04T19:30:00,reel,ia/l3_motion_drive.mp4|ia/l3_motion_drive_capa.jpg,"Em vez de abrir 40 PDFs, pergunte ao Claude. Com o Drive conectado, ele acha o arquivo e mostra a página.
 
 Comenta DRIVE que eu te mando no direct o guia.
 
@@ -741,7 +741,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #claudeai #googledrive #advocacia #produtividade #advogados"
-v3_ia_d12_post,v3_ia_d12_post,imagem,2026-12-04T20:45:00,ia/l3_drive_post_01.jpg,"Nome de arquivo que o Claude acha de primeira: código do cliente no começo, tipo e parte no meio, ano e mês no fim. Exemplo: 014_CCB_BancoX_2026-03.pdf.
+v3_ia_d12_post,v3_ia_d12_post,2026-12-04T20:45:00,imagem,ia/l3_drive_post_01.jpg,"Nome de arquivo que o Claude acha de primeira: código do cliente no começo, tipo e parte no meio, ano e mês no fim. Exemplo: 014_CCB_BancoX_2026-03.pdf.
 
 Comenta DRIVE que eu te mando o guia do conector.
 
@@ -749,7 +749,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #advocacia #organizacao #claudeai #googledrive #advogados"
-v3_ia_d12_reel_teste,v3_ia_d12_reel_teste,reel_teste,2026-12-11T11:30:00,ia/l3_motion_drive.mp4|ia/l3_motion_drive_capa.jpg,"Em vez de abrir 40 PDFs, pergunte ao Claude. Com o Drive conectado, ele acha o arquivo e mostra a página.
+v3_ia_d12_reel_teste,v3_ia_d12_reel_teste,2026-12-11T11:30:00,reel_teste,ia/l3_motion_drive.mp4|ia/l3_motion_drive_capa.jpg,"Em vez de abrir 40 PDFs, pergunte ao Claude. Com o Drive conectado, ele acha o arquivo e mostra a página.
 
 Comenta DRIVE que eu te mando no direct o guia.
 
@@ -759,7 +759,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #claudeai #googledrive #advocacia #produtividade #advogados"
-v3_ia_d13_car,v3_ia_d13_car,carrossel,2026-12-05T12:15:00,ia/l3_audiencia_01.jpg|ia/l3_audiencia_02.jpg|ia/l3_audiencia_03.jpg|ia/l3_audiencia_04.jpg|ia/l3_audiencia_05.jpg|ia/l3_audiencia_06.jpg|ia/l3_audiencia_07.jpg,"Véspera de audiência: reler as peças, achar o que está em disputa e pensar nas perguntas.
+v3_ia_d13_car,v3_ia_d13_car,2026-12-05T12:15:00,carrossel,ia/l3_audiencia_01.jpg|ia/l3_audiencia_02.jpg|ia/l3_audiencia_03.jpg|ia/l3_audiencia_04.jpg|ia/l3_audiencia_05.jpg|ia/l3_audiencia_06.jpg|ia/l3_audiencia_07.jpg,"Véspera de audiência: reler as peças, achar o que está em disputa e pensar nas perguntas.
 
 No carrossel, o pedido para o Claude montar o roteiro a partir dos autos: pontos controvertidos com a página, perguntas para cada testemunha e o que pedir que conste em ata. É rascunho; a estratégia é sua.
 
@@ -771,7 +771,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #audiencia #advocacia #processocivil #claudeai #advogados"
-v3_ia_d13_reel,v3_ia_d13_reel,reel,2026-12-05T19:30:00,ia/l3_motion_audiencia.mp4|ia/l3_motion_audiencia_capa.jpg,"Audiência amanhã? Suba as peças num projeto e peça o roteiro: pontos, provas e perguntas.
+v3_ia_d13_reel,v3_ia_d13_reel,2026-12-05T19:30:00,reel,ia/l3_motion_audiencia.mp4|ia/l3_motion_audiencia_capa.jpg,"Audiência amanhã? Suba as peças num projeto e peça o roteiro: pontos, provas e perguntas.
 
 Comenta AUDIENCIA que eu te mando no direct o pedido pronto.
 
@@ -781,7 +781,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #audiencia #advocacia #claudeai #processocivil #advogados"
-v3_ia_d13_post,v3_ia_d13_post,imagem,2026-12-05T20:45:00,ia/l3_audiencia_post_01.jpg,"Checklist da véspera: os pontos controvertidos estão fixados no saneamento? As testemunhas foram intimadas ou vão comparecer sem intimação? Os documentos estão separados e marcados?
+v3_ia_d13_post,v3_ia_d13_post,2026-12-05T20:45:00,imagem,ia/l3_audiencia_post_01.jpg,"Checklist da véspera: os pontos controvertidos estão fixados no saneamento? As testemunhas foram intimadas ou vão comparecer sem intimação? Os documentos estão separados e marcados?
 
 Comenta AUDIENCIA que eu te mando o pedido do roteiro.
 
@@ -791,7 +791,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #audiencia #processocivil #advocacia #checklist #advogados"
-v3_ia_d13_reel_teste,v3_ia_d13_reel_teste,reel_teste,2026-12-12T11:30:00,ia/l3_motion_audiencia.mp4|ia/l3_motion_audiencia_capa.jpg,"Audiência amanhã? Suba as peças num projeto e peça o roteiro: pontos, provas e perguntas.
+v3_ia_d13_reel_teste,v3_ia_d13_reel_teste,2026-12-12T11:30:00,reel_teste,ia/l3_motion_audiencia.mp4|ia/l3_motion_audiencia_capa.jpg,"Audiência amanhã? Suba as peças num projeto e peça o roteiro: pontos, provas e perguntas.
 
 Comenta AUDIENCIA que eu te mando no direct o pedido pronto.
 
@@ -801,7 +801,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #audiencia #advocacia #claudeai #processocivil #advogados"
-v3_ia_d14_car,v3_ia_d14_car,carrossel,2026-12-06T12:15:00,ia/l3_fonte_01.jpg|ia/l3_fonte_02.jpg|ia/l3_fonte_03.jpg|ia/l3_fonte_04.jpg|ia/l3_fonte_05.jpg|ia/l3_fonte_06.jpg|ia/l3_fonte_07.jpg,"A IA escreve texto provável. Ela não consulta o tribunal. Por isso o número do processo e a ementa podem parecer reais sem existir.
+v3_ia_d14_car,v3_ia_d14_car,2026-12-06T12:15:00,carrossel,ia/l3_fonte_01.jpg|ia/l3_fonte_02.jpg|ia/l3_fonte_03.jpg|ia/l3_fonte_04.jpg|ia/l3_fonte_05.jpg|ia/l3_fonte_06.jpg|ia/l3_fonte_07.jpg,"A IA escreve texto provável. Ela não consulta o tribunal. Por isso o número do processo e a ementa podem parecer reais sem existir.
 
 No carrossel, o pedido que obriga o Claude a mostrar a fonte de cada citação e onde eu confiro antes de usar. Não achou na fonte oficial? Sai da peça.
 
@@ -813,7 +813,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #inteligenciaartificial #advocacia #jurisprudencia #claudeai #advogados"
-v3_ia_d14_reel,v3_ia_d14_reel,reel,2026-12-06T19:30:00,ia/l3_motion_fonte.mp4|ia/l3_motion_fonte_capa.jpg,"O Claude citou um julgado. Ele existe? Peça a fonte e confira no site do tribunal antes de usar.
+v3_ia_d14_reel,v3_ia_d14_reel,2026-12-06T19:30:00,reel,ia/l3_motion_fonte.mp4|ia/l3_motion_fonte_capa.jpg,"O Claude citou um julgado. Ele existe? Peça a fonte e confira no site do tribunal antes de usar.
 
 Comenta FONTE que eu te mando no direct o checklist.
 
@@ -823,7 +823,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #inteligenciaartificial #advocacia #jurisprudencia #claudeai #advogados"
-v3_ia_d14_post,v3_ia_d14_post,imagem,2026-12-06T20:45:00,ia/l3_fonte_post_01.jpg,"Onde conferir cada citação: lei no planalto.gov.br, no texto compilado; súmula e tema nos sites do STF e do STJ; julgado na consulta processual do próprio tribunal.
+v3_ia_d14_post,v3_ia_d14_post,2026-12-06T20:45:00,imagem,ia/l3_fonte_post_01.jpg,"Onde conferir cada citação: lei no planalto.gov.br, no texto compilado; súmula e tema nos sites do STF e do STJ; julgado na consulta processual do próprio tribunal.
 
 Comenta FONTE que eu te mando o checklist de citações.
 
@@ -831,7 +831,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #advocacia #jurisprudencia #inteligenciaartificial #pesquisajuridica #advogados"
-v3_ia_d14_reel_teste,v3_ia_d14_reel_teste,reel_teste,2026-12-13T11:30:00,ia/l3_motion_fonte.mp4|ia/l3_motion_fonte_capa.jpg,"O Claude citou um julgado. Ele existe? Peça a fonte e confira no site do tribunal antes de usar.
+v3_ia_d14_reel_teste,v3_ia_d14_reel_teste,2026-12-13T11:30:00,reel_teste,ia/l3_motion_fonte.mp4|ia/l3_motion_fonte_capa.jpg,"O Claude citou um julgado. Ele existe? Peça a fonte e confira no site do tribunal antes de usar.
 
 Comenta FONTE que eu te mando no direct o checklist.
 
@@ -841,7 +841,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #inteligenciaartificial #advocacia #jurisprudencia #claudeai #advogados"
-v3_ia_d15_car,v3_ia_d15_car,carrossel,2026-12-07T12:15:00,ia/l3_planilha_01.jpg|ia/l3_planilha_02.jpg|ia/l3_planilha_03.jpg|ia/l3_planilha_04.jpg|ia/l3_planilha_05.jpg|ia/l3_planilha_06.jpg|ia/l3_planilha_07.jpg,"Processos no sistema, prazos na agenda, honorários numa planilha antiga. Dá para juntar tudo em um pedido.
+v3_ia_d15_car,v3_ia_d15_car,2026-12-07T12:15:00,carrossel,ia/l3_planilha_01.jpg|ia/l3_planilha_02.jpg|ia/l3_planilha_03.jpg|ia/l3_planilha_04.jpg|ia/l3_planilha_05.jpg|ia/l3_planilha_06.jpg|ia/l3_planilha_07.jpg,"Processos no sistema, prazos na agenda, honorários numa planilha antiga. Dá para juntar tudo em um pedido.
 
 No carrossel, o pedido para o Claude criar o arquivo Excel com uma linha por processo, filtros e resumo por fase. As datas são as que você informou: confira no sistema do tribunal.
 
@@ -853,7 +853,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #advocacia #organizacao #excel #claudeai #advogados"
-v3_ia_d15_reel,v3_ia_d15_reel,reel,2026-12-07T19:30:00,ia/l3_motion_planilha.mp4|ia/l3_motion_planilha_capa.jpg,"Cole a lista dos seus processos no Claude e receba o Excel pronto, com filtros e resumo por fase.
+v3_ia_d15_reel,v3_ia_d15_reel,2026-12-07T19:30:00,reel,ia/l3_motion_planilha.mp4|ia/l3_motion_planilha_capa.jpg,"Cole a lista dos seus processos no Claude e receba o Excel pronto, com filtros e resumo por fase.
 
 Comenta PLANILHA que eu te mando no direct o modelo.
 
@@ -863,7 +863,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #advocacia #excel #claudeai #organizacao #advogados"
-v3_ia_d15_post,v3_ia_d15_post,imagem,2026-12-07T20:45:00,ia/l3_planilha_post_01.jpg,"Quatro colunas que a planilha de processos precisa: próximo ato, data conferida no sistema, responsável e código do cliente no lugar do nome.
+v3_ia_d15_post,v3_ia_d15_post,2026-12-07T20:45:00,imagem,ia/l3_planilha_post_01.jpg,"Quatro colunas que a planilha de processos precisa: próximo ato, data conferida no sistema, responsável e código do cliente no lugar do nome.
 
 Comenta PLANILHA que eu te mando a planilha modelo.
 
@@ -871,7 +871,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #advocacia #organizacao #excel #gestaojuridica #advogados"
-v3_ia_d15_reel_teste,v3_ia_d15_reel_teste,reel_teste,2026-12-14T11:30:00,ia/l3_motion_planilha.mp4|ia/l3_motion_planilha_capa.jpg,"Cole a lista dos seus processos no Claude e receba o Excel pronto, com filtros e resumo por fase.
+v3_ia_d15_reel_teste,v3_ia_d15_reel_teste,2026-12-14T11:30:00,reel_teste,ia/l3_motion_planilha.mp4|ia/l3_motion_planilha_capa.jpg,"Cole a lista dos seus processos no Claude e receba o Excel pronto, com filtros e resumo por fase.
 
 Comenta PLANILHA que eu te mando no direct o modelo.
 
@@ -881,7 +881,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #advocacia #excel #claudeai #organizacao #advogados"
-v3_ia_d14_car,v3_ia_d14_car,carrossel,2026-12-10T12:15:00,ia/l3_fonte_01.jpg|ia/l3_fonte_02.jpg|ia/l3_fonte_03.jpg|ia/l3_fonte_04.jpg|ia/l3_fonte_05.jpg|ia/l3_fonte_06.jpg|ia/l3_fonte_07.jpg,"A IA escreve texto provável. Ela não consulta o tribunal. Por isso o número do processo e a ementa podem parecer reais sem existir.
+v3_ia_d14_car,v3_ia_d14_car,2026-12-10T12:15:00,carrossel,ia/l3_fonte_01.jpg|ia/l3_fonte_02.jpg|ia/l3_fonte_03.jpg|ia/l3_fonte_04.jpg|ia/l3_fonte_05.jpg|ia/l3_fonte_06.jpg|ia/l3_fonte_07.jpg,"A IA escreve texto provável. Ela não consulta o tribunal. Por isso o número do processo e a ementa podem parecer reais sem existir.
 
 No carrossel, o pedido que obriga o Claude a mostrar a fonte de cada citação e onde eu confiro antes de usar. Não achou na fonte oficial? Sai da peça.
 
@@ -893,7 +893,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #inteligenciaartificial #advocacia #jurisprudencia #claudeai #advogados"
-v3_ia_d14_reel,v3_ia_d14_reel,reel,2026-12-10T19:30:00,ia/l3_motion_fonte.mp4|ia/l3_motion_fonte_capa.jpg,"O Claude citou um julgado. Ele existe? Peça a fonte e confira no site do tribunal antes de usar.
+v3_ia_d14_reel,v3_ia_d14_reel,2026-12-10T19:30:00,reel,ia/l3_motion_fonte.mp4|ia/l3_motion_fonte_capa.jpg,"O Claude citou um julgado. Ele existe? Peça a fonte e confira no site do tribunal antes de usar.
 
 Comenta FONTE que eu te mando no direct o checklist.
 
@@ -903,7 +903,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #inteligenciaartificial #advocacia #jurisprudencia #claudeai #advogados"
-v3_ia_d14_post,v3_ia_d14_post,imagem,2026-12-10T20:45:00,ia/l3_fonte_post_01.jpg,"Onde conferir cada citação: lei no planalto.gov.br, no texto compilado; súmula e tema nos sites do STF e do STJ; julgado na consulta processual do próprio tribunal.
+v3_ia_d14_post,v3_ia_d14_post,2026-12-10T20:45:00,imagem,ia/l3_fonte_post_01.jpg,"Onde conferir cada citação: lei no planalto.gov.br, no texto compilado; súmula e tema nos sites do STF e do STJ; julgado na consulta processual do próprio tribunal.
 
 Comenta FONTE que eu te mando o checklist de citações.
 
@@ -911,7 +911,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #advocacia #jurisprudencia #inteligenciaartificial #pesquisajuridica #advogados"
-v3_ia_d11_reel_teste,v3_ia_d11_reel_teste,reel_teste,2026-12-18T11:30:00,ia/l3_motion_agenda.mp4|ia/l3_motion_agenda_capa.jpg,"Segunda, 8h. A semana já está pronta no Claude, sem você abrir agenda nem e-mail.
+v3_ia_d11_reel_teste,v3_ia_d11_reel_teste,2026-12-18T11:30:00,reel_teste,ia/l3_motion_agenda.mp4|ia/l3_motion_agenda_capa.jpg,"Segunda, 8h. A semana já está pronta no Claude, sem você abrir agenda nem e-mail.
 
 Comenta AGENDA que eu te mando no direct a tarefa pronta.
 
@@ -921,7 +921,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #claudeai #produtividade #advocacia #rotina #advogados"
-v3_ia_d12_reel_teste,v3_ia_d12_reel_teste,reel_teste,2026-12-15T11:30:00,ia/l3_motion_drive.mp4|ia/l3_motion_drive_capa.jpg,"Em vez de abrir 40 PDFs, pergunte ao Claude. Com o Drive conectado, ele acha o arquivo e mostra a página.
+v3_ia_d12_reel_teste,v3_ia_d12_reel_teste,2026-12-15T11:30:00,reel_teste,ia/l3_motion_drive.mp4|ia/l3_motion_drive_capa.jpg,"Em vez de abrir 40 PDFs, pergunte ao Claude. Com o Drive conectado, ele acha o arquivo e mostra a página.
 
 Comenta DRIVE que eu te mando no direct o guia.
 
@@ -931,7 +931,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #claudeai #googledrive #advocacia #produtividade #advogados"
-v3_ia_d13_reel_teste,v3_ia_d13_reel_teste,reel_teste,2026-12-16T11:30:00,ia/l3_motion_audiencia.mp4|ia/l3_motion_audiencia_capa.jpg,"Audiência amanhã? Suba as peças num projeto e peça o roteiro: pontos, provas e perguntas.
+v3_ia_d13_reel_teste,v3_ia_d13_reel_teste,2026-12-16T11:30:00,reel_teste,ia/l3_motion_audiencia.mp4|ia/l3_motion_audiencia_capa.jpg,"Audiência amanhã? Suba as peças num projeto e peça o roteiro: pontos, provas e perguntas.
 
 Comenta AUDIENCIA que eu te mando no direct o pedido pronto.
 
@@ -941,7 +941,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #audiencia #advocacia #claudeai #processocivil #advogados"
-v3_ia_d14_reel_teste,v3_ia_d14_reel_teste,reel_teste,2026-12-17T11:30:00,ia/l3_motion_fonte.mp4|ia/l3_motion_fonte_capa.jpg,"O Claude citou um julgado. Ele existe? Peça a fonte e confira no site do tribunal antes de usar.
+v3_ia_d14_reel_teste,v3_ia_d14_reel_teste,2026-12-17T11:30:00,reel_teste,ia/l3_motion_fonte.mp4|ia/l3_motion_fonte_capa.jpg,"O Claude citou um julgado. Ele existe? Peça a fonte e confira no site do tribunal antes de usar.
 
 Comenta FONTE que eu te mando no direct o checklist.
 
@@ -951,7 +951,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #inteligenciaartificial #advocacia #jurisprudencia #claudeai #advogados"
-v3_ia_d15_car,v3_ia_d15_car,carrossel,2026-12-01T00:00:00,ia/l3_planilha_01.jpg|ia/l3_planilha_02.jpg|ia/l3_planilha_03.jpg|ia/l3_planilha_04.jpg|ia/l3_planilha_05.jpg|ia/l3_planilha_06.jpg|ia/l3_planilha_07.jpg,"Processos no sistema, prazos na agenda, honorários numa planilha antiga. Dá para juntar tudo em um pedido.
+v3_ia_d15_car,v3_ia_d15_car,2026-12-01T00:00:00,carrossel,ia/l3_planilha_01.jpg|ia/l3_planilha_02.jpg|ia/l3_planilha_03.jpg|ia/l3_planilha_04.jpg|ia/l3_planilha_05.jpg|ia/l3_planilha_06.jpg|ia/l3_planilha_07.jpg,"Processos no sistema, prazos na agenda, honorários numa planilha antiga. Dá para juntar tudo em um pedido.
 
 No carrossel, o pedido para o Claude criar o arquivo Excel com uma linha por processo, filtros e resumo por fase. As datas são as que você informou: confira no sistema do tribunal.
 
@@ -963,7 +963,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #advocacia #organizacao #excel #claudeai #advogados"
-v3_ia_d15_reel,v3_ia_d15_reel,reel,2026-12-01T00:00:00,ia/l3_motion_planilha.mp4|ia/l3_motion_planilha_capa.jpg,"Cole a lista dos seus processos no Claude e receba o Excel pronto, com filtros e resumo por fase.
+v3_ia_d15_reel,v3_ia_d15_reel,2026-12-01T00:00:00,reel,ia/l3_motion_planilha.mp4|ia/l3_motion_planilha_capa.jpg,"Cole a lista dos seus processos no Claude e receba o Excel pronto, com filtros e resumo por fase.
 
 Comenta PLANILHA que eu te mando no direct o modelo.
 
@@ -973,7 +973,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #advocacia #excel #claudeai #organizacao #advogados"
-v3_ia_d15_post,v3_ia_d15_post,imagem,2026-12-01T00:00:00,ia/l3_planilha_post_01.jpg,"Quatro colunas que a planilha de processos precisa: próximo ato, data conferida no sistema, responsável e código do cliente no lugar do nome.
+v3_ia_d15_post,v3_ia_d15_post,2026-12-01T00:00:00,imagem,ia/l3_planilha_post_01.jpg,"Quatro colunas que a planilha de processos precisa: próximo ato, data conferida no sistema, responsável e código do cliente no lugar do nome.
 
 Comenta PLANILHA que eu te mando a planilha modelo.
 
@@ -981,7 +981,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #advocacia #organizacao #excel #gestaojuridica #advogados"
-v3_ia_d9_reel_teste,v3_ia_d9_reel_teste,reel_teste,2026-12-01T00:00:00,ia/l3_motion_diabo.mp4|ia/l3_motion_diabo_capa.jpg,"O juiz e a parte contrária vão procurar o ponto fraco da sua peça. Melhor você achar antes.
+v3_ia_d9_reel_teste,v3_ia_d9_reel_teste,2026-12-01T00:00:00,reel_teste,ia/l3_motion_diabo.mp4|ia/l3_motion_diabo_capa.jpg,"O juiz e a parte contrária vão procurar o ponto fraco da sua peça. Melhor você achar antes.
 
 Comenta DIABO que eu te mando no direct a skill advogado-do-diabo e o PDF de instalação.
 
@@ -991,7 +991,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #claudeai #advocacia #protocolo #inteligenciaartificial #advogados"
-v3_ia_d12r_car,v3_ia_d12r_car,carrossel,2026-12-01T00:00:00,ia/l3_drive_01.jpg|ia/l3_drive_02.jpg|ia/l3_drive_03.jpg|ia/l3_drive_04.jpg|ia/l3_drive_05.jpg|ia/l3_drive_06.jpg|ia/l3_drive_07.jpg,"Cliente na linha e o aditivo perdido entre 40 PDFs.
+v3_ia_d12r_car,v3_ia_d12r_car,2026-12-01T00:00:00,carrossel,ia/l3_drive_01.jpg|ia/l3_drive_02.jpg|ia/l3_drive_03.jpg|ia/l3_drive_04.jpg|ia/l3_drive_05.jpg|ia/l3_drive_06.jpg|ia/l3_drive_07.jpg,"Cliente na linha e o aditivo perdido entre 40 PDFs.
 
 Com o Google Drive conectado ao Claude, você pergunta como falaria e ele acha o arquivo e responde com o dado e a página. No carrossel, como conectar e o pedido.
 
@@ -1005,7 +1005,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #claudeai #googledrive #advocacia #lgpd #advogados"
-v3_ia_d12r_reel,v3_ia_d12r_reel,reel,2026-12-01T00:00:00,ia/l3_motion_drive.mp4|ia/l3_motion_drive_capa.jpg,"Em vez de abrir 40 PDFs, pergunte ao Claude. Com o Drive conectado, ele acha o arquivo e mostra a página.
+v3_ia_d12r_reel,v3_ia_d12r_reel,2026-12-01T00:00:00,reel,ia/l3_motion_drive.mp4|ia/l3_motion_drive_capa.jpg,"Em vez de abrir 40 PDFs, pergunte ao Claude. Com o Drive conectado, ele acha o arquivo e mostra a página.
 
 Comenta DRIVE que eu te mando no direct o guia.
 
@@ -1015,7 +1015,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #claudeai #googledrive #advocacia #produtividade #advogados"
-v3_ia_d12r_post,v3_ia_d12r_post,imagem,2026-12-01T00:00:00,ia/l3_drive_post_01.jpg,"Nome de arquivo que o Claude acha de primeira: código do cliente no começo, tipo e parte no meio, ano e mês no fim. Exemplo: 014_CCB_BancoX_2026-03.pdf.
+v3_ia_d12r_post,v3_ia_d12r_post,2026-12-01T00:00:00,imagem,ia/l3_drive_post_01.jpg,"Nome de arquivo que o Claude acha de primeira: código do cliente no começo, tipo e parte no meio, ano e mês no fim. Exemplo: 014_CCB_BancoX_2026-03.pdf.
 
 Comenta DRIVE que eu te mando o guia do conector.
 
@@ -1023,7 +1023,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #advocacia #organizacao #claudeai #googledrive #advogados"
-v3_ia_d10_reel_teste,v3_ia_d10_reel_teste,reel_teste,2026-12-01T00:00:00,ia/l3_motion_cliente.mp4|ia/l3_motion_cliente_capa.jpg,"“Defiro parcialmente a tutela.” O cliente leu e ligou três vezes. Um pedido resolve a tradução.
+v3_ia_d10_reel_teste,v3_ia_d10_reel_teste,2026-12-01T00:00:00,reel_teste,ia/l3_motion_cliente.mp4|ia/l3_motion_cliente_capa.jpg,"“Defiro parcialmente a tutela.” O cliente leu e ligou três vezes. Um pedido resolve a tradução.
 
 Comenta CLIENTE que eu te mando no direct os 10 pedidos de atendimento.
 
@@ -1033,7 +1033,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #advocacia #atendimento #claudeai #whatsapp #advogados"
-v3_ia_d13r_car,v3_ia_d13r_car,carrossel,2026-12-01T00:00:00,ia/l3_audiencia_01.jpg|ia/l3_audiencia_02.jpg|ia/l3_audiencia_03.jpg|ia/l3_audiencia_04.jpg|ia/l3_audiencia_05.jpg|ia/l3_audiencia_06.jpg|ia/l3_audiencia_07.jpg,"Véspera de audiência: reler as peças, achar o que está em disputa e pensar nas perguntas.
+v3_ia_d13r_car,v3_ia_d13r_car,2026-12-01T00:00:00,carrossel,ia/l3_audiencia_01.jpg|ia/l3_audiencia_02.jpg|ia/l3_audiencia_03.jpg|ia/l3_audiencia_04.jpg|ia/l3_audiencia_05.jpg|ia/l3_audiencia_06.jpg|ia/l3_audiencia_07.jpg,"Véspera de audiência: reler as peças, achar o que está em disputa e pensar nas perguntas.
 
 No carrossel, o pedido para o Claude montar o roteiro a partir dos autos: pontos controvertidos com a página, perguntas para cada testemunha e o que pedir que conste em ata. É rascunho; a estratégia é sua.
 
@@ -1045,7 +1045,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #audiencia #advocacia #processocivil #claudeai #advogados"
-v3_ia_d13r_reel,v3_ia_d13r_reel,reel,2026-12-01T00:00:00,ia/l3_motion_audiencia.mp4|ia/l3_motion_audiencia_capa.jpg,"Audiência amanhã? Suba as peças num projeto e peça o roteiro: pontos, provas e perguntas.
+v3_ia_d13r_reel,v3_ia_d13r_reel,2026-12-01T00:00:00,reel,ia/l3_motion_audiencia.mp4|ia/l3_motion_audiencia_capa.jpg,"Audiência amanhã? Suba as peças num projeto e peça o roteiro: pontos, provas e perguntas.
 
 Comenta AUDIENCIA que eu te mando no direct o pedido pronto.
 
@@ -1055,7 +1055,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #audiencia #advocacia #claudeai #processocivil #advogados"
-v3_ia_d13r_post,v3_ia_d13r_post,imagem,2026-12-01T00:00:00,ia/l3_audiencia_post_01.jpg,"Checklist da véspera: os pontos controvertidos estão fixados no saneamento? As testemunhas foram intimadas ou vão comparecer sem intimação? Os documentos estão separados e marcados?
+v3_ia_d13r_post,v3_ia_d13r_post,2026-12-01T00:00:00,imagem,ia/l3_audiencia_post_01.jpg,"Checklist da véspera: os pontos controvertidos estão fixados no saneamento? As testemunhas foram intimadas ou vão comparecer sem intimação? Os documentos estão separados e marcados?
 
 Comenta AUDIENCIA que eu te mando o pedido do roteiro.
 
@@ -1065,7 +1065,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #audiencia #processocivil #advocacia #checklist #advogados"
-v3_ia_d14_car,v3_ia_d14_car,carrossel,2026-12-01T00:00:00,ia/l3_fonte_01.jpg|ia/l3_fonte_02.jpg|ia/l3_fonte_03.jpg|ia/l3_fonte_04.jpg|ia/l3_fonte_05.jpg|ia/l3_fonte_06.jpg|ia/l3_fonte_07.jpg,"A IA escreve texto provável. Ela não consulta o tribunal. Por isso o número do processo e a ementa podem parecer reais sem existir.
+v3_ia_d14_car,v3_ia_d14_car,2026-12-01T00:00:00,carrossel,ia/l3_fonte_01.jpg|ia/l3_fonte_02.jpg|ia/l3_fonte_03.jpg|ia/l3_fonte_04.jpg|ia/l3_fonte_05.jpg|ia/l3_fonte_06.jpg|ia/l3_fonte_07.jpg,"A IA escreve texto provável. Ela não consulta o tribunal. Por isso o número do processo e a ementa podem parecer reais sem existir.
 
 No carrossel, o pedido que obriga o Claude a mostrar a fonte de cada citação e onde eu confiro antes de usar. Não achou na fonte oficial? Sai da peça.
 
@@ -1077,7 +1077,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #inteligenciaartificial #advocacia #jurisprudencia #claudeai #advogados"
-v3_ia_d14_reel,v3_ia_d14_reel,reel,2026-12-01T00:00:00,ia/l3_motion_fonte.mp4|ia/l3_motion_fonte_capa.jpg,"O Claude citou um julgado. Ele existe? Peça a fonte e confira no site do tribunal antes de usar.
+v3_ia_d14_reel,v3_ia_d14_reel,2026-12-01T00:00:00,reel,ia/l3_motion_fonte.mp4|ia/l3_motion_fonte_capa.jpg,"O Claude citou um julgado. Ele existe? Peça a fonte e confira no site do tribunal antes de usar.
 
 Comenta FONTE que eu te mando no direct o checklist.
 
@@ -1087,7 +1087,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #inteligenciaartificial #advocacia #jurisprudencia #claudeai #advogados"
-v3_ia_d14_post,v3_ia_d14_post,imagem,2026-12-01T00:00:00,ia/l3_fonte_post_01.jpg,"Onde conferir cada citação: lei no planalto.gov.br, no texto compilado; súmula e tema nos sites do STF e do STJ; julgado na consulta processual do próprio tribunal.
+v3_ia_d14_post,v3_ia_d14_post,2026-12-01T00:00:00,imagem,ia/l3_fonte_post_01.jpg,"Onde conferir cada citação: lei no planalto.gov.br, no texto compilado; súmula e tema nos sites do STF e do STJ; julgado na consulta processual do próprio tribunal.
 
 Comenta FONTE que eu te mando o checklist de citações.
 
@@ -1095,7 +1095,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #advocacia #jurisprudencia #inteligenciaartificial #pesquisajuridica #advogados"
-v3_ia_d16_car,v3_ia_d16_car,carrossel,2026-12-01T00:00:00,ia/l4_oab_01.jpg|ia/l4_oab_02.jpg|ia/l4_oab_03.jpg|ia/l4_oab_04.jpg|ia/l4_oab_05.jpg|ia/l4_oab_06.jpg|ia/l4_oab_07.jpg,"A OAB não proibiu o advogado de usar IA.
+v3_ia_d16_car,v3_ia_d16_car,2026-12-01T00:00:00,carrossel,ia/l4_oab_01.jpg|ia/l4_oab_02.jpg|ia/l4_oab_03.jpg|ia/l4_oab_04.jpg|ia/l4_oab_05.jpg|ia/l4_oab_06.jpg|ia/l4_oab_07.jpg,"A OAB não proibiu o advogado de usar IA.
 
 Li a Resolução 16/2026 do Conselho Federal (9/10/2026). Ela trata de acordos (termos de ajustamento de conduta) com empresas que vendem IA para a área jurídica: veda captação indevida de clientela, publicidade que faça parecer que a IA substitui o advogado e exige supervisão humana, sigilo e transparência.
 
@@ -1109,7 +1109,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #oab #advocacia #inteligenciaartificial #eticaprofissional #advogados"
-v3_ia_d11r_reel,v3_ia_d11r_reel,reel,2026-12-01T00:00:00,ia/l3_motion_agenda.mp4|ia/l3_motion_agenda_capa.jpg,"Segunda, 8h. A semana já está pronta no Claude, sem você abrir agenda nem e-mail.
+v3_ia_d11r_reel,v3_ia_d11r_reel,2026-12-01T00:00:00,reel,ia/l3_motion_agenda.mp4|ia/l3_motion_agenda_capa.jpg,"Segunda, 8h. A semana já está pronta no Claude, sem você abrir agenda nem e-mail.
 
 Comenta AGENDA que eu te mando no direct a tarefa pronta.
 
@@ -1119,7 +1119,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #claudeai #produtividade #advocacia #rotina #advogados"
-v3_ia_d11r_post,v3_ia_d11r_post,imagem,2026-12-01T00:00:00,ia/l3_agenda_post_01.jpg,"Conector não é para ligar tudo. Agenda eu ligo. E-mail, só a conta do escritório. Drive inteiro, não: organizo por pasta de cliente e peço só a pasta do caso.
+v3_ia_d11r_post,v3_ia_d11r_post,2026-12-01T00:00:00,imagem,ia/l3_agenda_post_01.jpg,"Conector não é para ligar tudo. Agenda eu ligo. E-mail, só a conta do escritório. Drive inteiro, não: organizo por pasta de cliente e peço só a pasta do caso.
 
 Comenta AGENDA que eu te mando a tarefa do resumo da semana.
 
@@ -1127,7 +1127,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #claudeai #lgpd #advocacia #produtividade #advogados"
-v3_ia_d17_car,v3_ia_d17_car,carrossel,2026-12-01T00:00:00,ia/l4_app_01.jpg|ia/l4_app_02.jpg|ia/l4_app_03.jpg|ia/l4_app_04.jpg|ia/l4_app_05.jpg|ia/l4_app_06.jpg|ia/l4_app_07.jpg,"Esse prompt virou um app no meu computador.
+v3_ia_d17_car,v3_ia_d17_car,2026-12-01T00:00:00,carrossel,ia/l4_app_01.jpg|ia/l4_app_02.jpg|ia/l4_app_03.jpg|ia/l4_app_04.jpg|ia/l4_app_05.jpg|ia/l4_app_06.jpg|ia/l4_app_07.jpg,"Esse prompt virou um app no meu computador.
 
 Desde 24/11, o Claude Desktop instala um artefato (a ferramenta que ele cria ao lado da conversa) como aplicativo no Mac ou no Windows, com ícone e janela próprios. É beta e está em todos os planos.
 
@@ -1141,7 +1141,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #claudeai #inteligenciaartificial #advocacia #produtividade #advogados"
-v3_ia_d17_reel,v3_ia_d17_reel,reel,2026-12-01T00:00:00,ia/l4_motion_app.mp4|ia/l4_motion_app_capa.jpg,"Peça ao Claude um checklist, instale como app e abra pelo ícone. Sem programar.
+v3_ia_d17_reel,v3_ia_d17_reel,2026-12-01T00:00:00,reel,ia/l4_motion_app.mp4|ia/l4_motion_app_capa.jpg,"Peça ao Claude um checklist, instale como app e abra pelo ícone. Sem programar.
 
 Beta no Claude Desktop, Mac e Windows, todos os planos. Exemplo ilustrativo.
 
@@ -1149,7 +1149,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #claudeai #advocacia #produtividade #tecnologiajuridica #advogados"
-v3_ia_d17_post,v3_ia_d17_post,imagem,2026-12-01T00:00:00,ia/l4_app_post_01.jpg,"Do prompt ao app em três passos: peça a ferramenta, escolha Install as app no menu do artefato (em Share) e abra pelo ícone.
+v3_ia_d17_post,v3_ia_d17_post,2026-12-01T00:00:00,imagem,ia/l4_app_post_01.jpg,"Do prompt ao app em três passos: peça a ferramenta, escolha Install as app no menu do artefato (em Share) e abra pelo ícone.
 
 Para testar, use dados fictícios e deixe as permissões no padrão.
 
@@ -1157,7 +1157,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #claudeai #advocacia #automacao #inteligenciaartificial #advogados"
-v3_ia_d18_car,v3_ia_d18_car,carrossel,2026-12-01T00:00:00,ia/l4_sigilo_01.jpg|ia/l4_sigilo_02.jpg|ia/l4_sigilo_03.jpg|ia/l4_sigilo_04.jpg|ia/l4_sigilo_05.jpg|ia/l4_sigilo_06.jpg|ia/l4_sigilo_07.jpg,"5 coisas que eu nunca colo na IA.
+v3_ia_d18_car,v3_ia_d18_car,2026-12-01T00:00:00,carrossel,ia/l4_sigilo_01.jpg|ia/l4_sigilo_02.jpg|ia/l4_sigilo_03.jpg|ia/l4_sigilo_04.jpg|ia/l4_sigilo_05.jpg|ia/l4_sigilo_06.jpg|ia/l4_sigilo_07.jpg,"5 coisas que eu nunca colo na IA.
 
 Nome real do cliente, CPF e conta, senha, estratégia com o nome das partes e qualquer texto que eu não conferi. A análise sai igual com códigos no lugar dos nomes, e o sigilo profissional fica com você.
 
@@ -1169,7 +1169,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #sigiloprofissional #advocacia #lgpd #inteligenciaartificial #advogados"
-v3_ia_d18_reel,v3_ia_d18_reel,reel,2026-12-01T00:00:00,ia/l4_motion_sigilo.mp4|ia/l4_motion_sigilo_capa.jpg,"Antes de colar, troque: nome vira código, CPF vira número inventado, banco vira Banco X. A resposta da IA é a mesma.
+v3_ia_d18_reel,v3_ia_d18_reel,2026-12-01T00:00:00,reel,ia/l4_motion_sigilo.mp4|ia/l4_motion_sigilo_capa.jpg,"Antes de colar, troque: nome vira código, CPF vira número inventado, banco vira Banco X. A resposta da IA é a mesma.
 
 Salva e manda para quem trabalha com você. Dados fictícios.
 
@@ -1177,7 +1177,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #sigiloprofissional #advocacia #lgpd #claudeai #advogados"
-v3_ia_d18_post,v3_ia_d18_post,imagem,2026-12-01T00:00:00,ia/l4_sigilo_post_01.jpg,"Troque antes de colar: Maria Souza vira Cliente 014, o CPF vira 000.000.000-00, o banco vira Banco X.
+v3_ia_d18_post,v3_ia_d18_post,2026-12-01T00:00:00,imagem,ia/l4_sigilo_post_01.jpg,"Troque antes de colar: Maria Souza vira Cliente 014, o CPF vira 000.000.000-00, o banco vira Banco X.
 
 Dados fictícios. Base: Código de Ética e Disciplina da OAB, arts. 35 a 38.
 
@@ -1185,7 +1185,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #sigiloprofissional #advocacia #lgpd #protecaodedados #advogados"
-v3_ia_d15_reel_teste,v3_ia_d15_reel_teste,reel_teste,2026-12-01T00:00:00,ia/l3_motion_planilha.mp4|ia/l3_motion_planilha_capa.jpg,"Cole a lista dos seus processos no Claude e receba o Excel pronto, com filtros e resumo por fase.
+v3_ia_d15_reel_teste,v3_ia_d15_reel_teste,2026-12-01T00:00:00,reel_teste,ia/l3_motion_planilha.mp4|ia/l3_motion_planilha_capa.jpg,"Cole a lista dos seus processos no Claude e receba o Excel pronto, com filtros e resumo por fase.
 
 Comenta PLANILHA que eu te mando no direct o modelo.
 
@@ -1195,7 +1195,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #advocacia #excel #claudeai #organizacao #advogados"
-v3_ia_d12_reel_teste,v3_ia_d12_reel_teste,reel_teste,2026-12-01T00:00:00,ia/l3_motion_drive.mp4|ia/l3_motion_drive_capa.jpg,"Em vez de abrir 40 PDFs, pergunte ao Claude. Com o Drive conectado, ele acha o arquivo e mostra a página.
+v3_ia_d12_reel_teste,v3_ia_d12_reel_teste,2026-12-01T00:00:00,reel_teste,ia/l3_motion_drive.mp4|ia/l3_motion_drive_capa.jpg,"Em vez de abrir 40 PDFs, pergunte ao Claude. Com o Drive conectado, ele acha o arquivo e mostra a página.
 
 Comenta DRIVE que eu te mando no direct o guia.
 
@@ -1205,7 +1205,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #claudeai #googledrive #advocacia #produtividade #advogados"
-v3_ia_d13_reel_teste,v3_ia_d13_reel_teste,reel_teste,2026-12-01T00:00:00,ia/l3_motion_audiencia.mp4|ia/l3_motion_audiencia_capa.jpg,"Audiência amanhã? Suba as peças num projeto e peça o roteiro: pontos, provas e perguntas.
+v3_ia_d13_reel_teste,v3_ia_d13_reel_teste,2026-12-01T00:00:00,reel_teste,ia/l3_motion_audiencia.mp4|ia/l3_motion_audiencia_capa.jpg,"Audiência amanhã? Suba as peças num projeto e peça o roteiro: pontos, provas e perguntas.
 
 Comenta AUDIENCIA que eu te mando no direct o pedido pronto.
 
@@ -1215,7 +1215,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #audiencia #advocacia #claudeai #processocivil #advogados"
-v3_ia_d14_reel_teste,v3_ia_d14_reel_teste,reel_teste,2026-12-01T00:00:00,ia/l3_motion_fonte.mp4|ia/l3_motion_fonte_capa.jpg,"O Claude citou um julgado. Ele existe? Peça a fonte e confira no site do tribunal antes de usar.
+v3_ia_d14_reel_teste,v3_ia_d14_reel_teste,2026-12-01T00:00:00,reel_teste,ia/l3_motion_fonte.mp4|ia/l3_motion_fonte_capa.jpg,"O Claude citou um julgado. Ele existe? Peça a fonte e confira no site do tribunal antes de usar.
 
 Comenta FONTE que eu te mando no direct o checklist.
 
@@ -1225,7 +1225,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #inteligenciaartificial #advocacia #jurisprudencia #claudeai #advogados"
-v3_ia_d11_reel_teste,v3_ia_d11_reel_teste,reel_teste,2026-12-01T00:00:00,ia/l3_motion_agenda.mp4|ia/l3_motion_agenda_capa.jpg,"Segunda, 8h. A semana já está pronta no Claude, sem você abrir agenda nem e-mail.
+v3_ia_d11_reel_teste,v3_ia_d11_reel_teste,2026-12-01T00:00:00,reel_teste,ia/l3_motion_agenda.mp4|ia/l3_motion_agenda_capa.jpg,"Segunda, 8h. A semana já está pronta no Claude, sem você abrir agenda nem e-mail.
 
 Comenta AGENDA que eu te mando no direct a tarefa pronta.
 
@@ -1235,7 +1235,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #claudeai #produtividade #advocacia #rotina #advogados"
-v3_ia_d17_reel_teste,v3_ia_d17_reel_teste,reel_teste,2026-12-01T00:00:00,ia/l4_motion_app.mp4|ia/l4_motion_app_capa.jpg,"Peça ao Claude um checklist, instale como app e abra pelo ícone. Sem programar.
+v3_ia_d17_reel_teste,v3_ia_d17_reel_teste,2026-12-01T00:00:00,reel_teste,ia/l4_motion_app.mp4|ia/l4_motion_app_capa.jpg,"Peça ao Claude um checklist, instale como app e abra pelo ícone. Sem programar.
 
 Beta no Claude Desktop, Mac e Windows, todos os planos. Exemplo ilustrativo.
 
@@ -1243,7 +1243,7 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #claudeai #advocacia #produtividade #tecnologiajuridica #advogados"
-v3_ia_d18_reel_teste,v3_ia_d18_reel_teste,reel_teste,2026-12-01T00:00:00,ia/l4_motion_sigilo.mp4|ia/l4_motion_sigilo_capa.jpg,"Antes de colar, troque: nome vira código, CPF vira número inventado, banco vira Banco X. A resposta da IA é a mesma.
+v3_ia_d18_reel_teste,v3_ia_d18_reel_teste,2026-12-01T00:00:00,reel_teste,ia/l4_motion_sigilo.mp4|ia/l4_motion_sigilo_capa.jpg,"Antes de colar, troque: nome vira código, CPF vira número inventado, banco vira Banco X. A resposta da IA é a mesma.
 
 Salva e manda para quem trabalha com você. Dados fictícios.
 
@@ -1251,3 +1251,537 @@ Leonardo Rezende
 Especialista em dívidas empresariais
 
 #sigiloprofissional #advocacia #lgpd #claudeai #advogados"
+l6_t_info_403,l6_t_info_403_adiado,2027-03-01T09:30:00,reel_teste,ia/l6_info_403.mp4|info/info_403.jpg,"O melhor conselho de dinheiro que recebi é o mais simples: gastar menos do que entra, mesmo quando entra bastante. É fácil de dizer e difícil de manter, e é por isso que funciona para quem consegue.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#educacaofinanceira #disciplina #dinheiro #mentalidade #empresarios"
+l6_t_info_394,l6_t_info_394_adiado,2027-03-01T11:30:00,reel_teste,ia/l6_info_394.mp4|info/info_394.jpg,"Contratos de crédito vão ficando para trás na gaveta. Uma revisão por ano, olhando taxa, garantias e vencimentos, mostra o que dá para renegociar ou até levar para outro banco.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#contratobancario #revisaodecontratos #portabilidade #gestaodepassivos #dividasempresariais"
+l6_t_tw_073,l6_t_tw_073_adiado,2027-03-02T09:30:00,reel_teste,ia/l6_tw_073.mp4|tw/tw_073.jpg,"Em negócio e em carreira a gente se compara demais com os outros. Mas a vitória mais importante costuma ser silenciosa: fazer a ligação naquele dia em que dava vontade de deixar para lá, encarar a tarefa difícil, olhar de frente para o problema.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#superacao #determinacao #disciplina #empreendedorismo #advocacia"
+l6_t_info_395,l6_t_info_395_adiado,2027-03-02T11:30:00,reel_teste,ia/l6_info_395.mp4|info/info_395.jpg,"Desconto só é desconto quando você sabe sobre qual valor ele incide. Pedir o saldo atualizado por escrito e comparar com a oferta mostra o tamanho real da vantagem.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#quitacao #negociacaodedividas #desconto #gestaodepassivos #dividasempresariais"
+l6_t_tw_074,l6_t_tw_074_adiado,2027-03-03T09:30:00,reel_teste,ia/l6_tw_074.mp4|tw/tw_074.jpg,"Quem quer evitar qualquer chance de erro acaba não tentando, e no negócio isso significa abrir mão de oportunidades. Avalie o risco, planeje o que fizer sentido e aceite que parte do caminho inclui falhar e ajustar.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#risco #coragem #tentativas #gestaodepassivos #mentalidade"
+l6_t_info_396,l6_t_info_396_adiado,2027-03-03T11:30:00,reel_teste,ia/l6_info_396.mp4|info/info_396.jpg,"Ver a TJLP no meio do contrato não é estranho. A Súmula 288 do STJ diz que ela pode servir como indexador de correção monetária em contratos bancários. O que importa é saber qual índice está no seu contrato e como ele entra no cálculo da parcela.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#tjlp #correcaomonetaria #contratobancario #gestaodepassivos #financiamento"
+v3_l5_v01_oab_teste,v3_l5_v01_oab_teste_adiado,2027-03-04T09:30:00,reel_teste,ia/l5_v01_oab.mp4|ia/l5_v01_oab_capa.jpg,"A OAB não proibiu o advogado de usar IA. A Resolução 16/2026 trata de empresas que vendem IA jurídica; para quem usa IA no escritório, a regra continua: você revisa, assina e responde.
+
+Fonte: Resolução CFOAB nº 16/2026, Diário Eletrônico da OAB de 13/10/2026.
+
+Salva para usar depois.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#oab #advocacia #inteligenciaartificial #eticaprofissional #advogados"
+l6_t_tw_075,l6_t_tw_075_adiado,2027-03-04T11:30:00,reel_teste,ia/l6_tw_075.mp4|tw/tw_075.jpg,"Sorte costuma aparecer para quem está por perto quando a oportunidade surge: o profissional conhecido pelo bom trabalho, o empresário organizado que consegue aproveitar uma chance. Fazer o certo prepara o terreno.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#sorte #preparacao #constancia #dividasempresariais #gestaoempresarial"
+l6_t_info_397,l6_t_info_397_adiado,2027-03-05T09:30:00,reel_teste,ia/l6_info_397.mp4|info/info_397.jpg,"Parcelar a fatura costuma custar menos que o rotativo, mas não é de graça. Peça a simulação e olhe a taxa ao mês e o total das parcelas, não apenas o valor de cada uma.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#parcelamentodafatura #rotativo #cartaodecredito #gestaodepassivos #jurosdocartao"
+l6_t_tw_076,l6_t_tw_076_adiado,2027-03-05T11:30:00,reel_teste,ia/l6_tw_076.mp4|tw/tw_076.jpg,"Fechar o caixa toda sexta, conferir contratos, atender o mesmo tipo de pedido de novo. Parece sem graça, mas é essa repetição que dá solidez ao negócio. O topo é a soma de muitos anos de trabalho comum bem feito.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#longoprazo #rotina #constancia #advocacia #empresario"
+l6_t_info_398,l6_t_info_398_adiado,2027-03-06T09:30:00,reel_teste,ia/l6_info_398.mp4|info/info_398.jpg,"Na carta de fiança bancária, o banco garante uma obrigação da empresa perante terceiros. Em troca, cobra uma comissão e normalmente pede uma contragarantia. Vale entender os dois custos antes de contratar.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#cartadefianca #garantias #credito #gestaodepassivos #direitobancario"
+l6_t_tw_077,l6_t_tw_077_adiado,2027-03-06T11:30:00,reel_teste,ia/l6_tw_077.mp4|tw/tw_077.jpg,"O abandono de um hábito começa pequeno: pular um dia, empurrar um prazo, deixar uma conta para depois. Cada exceção parece inofensiva, mas abre espaço para a próxima. Fique de olho na primeira desculpa.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#habitos #disciplina #procrastinacao #mentalidade #financaspj"
+l6_t_info_399,l6_t_info_399_adiado,2027-03-07T09:30:00,reel_teste,ia/l6_info_399.mp4|info/info_399.jpg,"Guardar R$ 200 por mês, sem contar rendimento, já forma R$ 2.400 em um ano. O que pesa é a constância. Quem começa pequeno cria o hábito e depois aumenta com mais tranquilidade.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#reservadeemergencia #educacaofinanceira #disciplina #constancia #dinheiro"
+l6_t_tw_078,l6_t_tw_078_adiado,2027-03-07T11:30:00,reel_teste,ia/l6_tw_078.mp4|tw/tw_078.jpg,"Responder mensagem, apagar incêndio e participar de reunião enche a agenda, mas nem sempre avança o que importa. No fim da semana, pergunte o que andou de verdade. Se a resposta for pouco, ajuste o foco.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#produtividade #foco #constancia #gestaoempresarial #empreendedorismo"
+l6_t_info_400,l6_t_info_400_adiado,2027-03-08T09:30:00,reel_teste,ia/l6_info_400.mp4|info/info_400.jpg,"Mercado, contrato e regras mudam, e o que eu sabia ontem pode estar desatualizado hoje. Reler e revisar o que já domino é um jeito de evitar erro por excesso de confiança.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#humildade #estudo #advocacia #trabalho #mentalidade"
+l6_t_tw_079,l6_t_tw_079_adiado,2027-03-08T11:30:00,reel_teste,ia/l6_tw_079.mp4|tw/tw_079.jpg,"No começo, estudar toda manhã ou conferir as contas toda semana exige força de vontade. Com a repetição, vira parte de quem você é e deixa de ser luta. Por isso vale insistir nas primeiras semanas, que são as mais pesadas.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#constancia #habitos #identidade #empresario #gestaodepassivos"
+l6_t_info_401,l6_t_info_401_adiado,2027-03-09T09:30:00,reel_teste,ia/l6_info_401.mp4|info/info_401.jpg,"Pedir ajuda não diminui ninguém. Perguntar a quem entende do assunto economiza tempo e evita erro. Eu aprendo mais depressa quando admito o que ainda não sei.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#humildade #aprendizado #trabalho #advocacia #mentalidade"
+l6_t_tw_080,l6_t_tw_080_adiado,2027-03-09T11:30:00,reel_teste,ia/l6_tw_080.mp4|tw/tw_080.jpg,"Cumprir o que prometeu ao cliente, ao funcionário e ao fornecedor constrói uma credibilidade que não se compra. Em momento de aperto, quem tem essa fama encontra mais boa vontade para conversar e negociar.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#coerencia #credibilidade #etica #financaspj #dividasempresariais"
+l6_t_info_402,l6_t_info_402_adiado,2027-03-10T09:30:00,reel_teste,ia/l6_info_402.mp4|info/info_402.jpg,"Taxa que varia conforme um índice divulgado por entidades do próprio mercado merece atenção na leitura do contrato. A Súmula 176 do STJ diz que é nula a cláusula que sujeita o devedor à taxa divulgada pela ANBID/CETIP. Sempre veja de onde vem o indexador.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#taxadejuros #clausulacontratual #direitobancario #gestaodepassivos #dividasempresariais"
+l6_t_tw_081,l6_t_tw_081_adiado,2027-03-10T11:30:00,reel_teste,ia/l6_tw_081.mp4|tw/tw_081.jpg,"Querer crescer é ótimo. O sinal de alerta é quando você passa a ignorar regra, relação ou a própria saúde para chegar lá. Um teste simples: se tivesse que contar a todos como chegou, ficaria tranquilo?
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#ambicao #etica #crescimento #empreendedorismo #advocacia"
+l6_t_tw_082,l6_t_tw_082_adiado,2027-03-11T09:30:00,reel_teste,ia/l6_tw_082.mp4|tw/tw_082.jpg,"Toda habilidade profissional nasce mal feita. O primeiro texto sai ruim, o segundo sai menos ruim, e assim vai. Quem insiste, pede opinião e corrige ganha segurança. Não saber no começo é normal. O importante é continuar.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#aprendizado #pratica #iniciocarreira #advocacia #mentalidade"
+l6_t_info_404,l6_t_info_404_adiado,2027-03-11T11:30:00,reel_teste,ia/l6_info_404.mp4|info/info_404.jpg,"Estudar finanças mudou a forma como eu explico a dívida. Quando entendo caixa, juros e prazo, consigo conversar com o empresário na linguagem do negócio dele e conferir melhor os números do contrato.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#advocacia #estudo #financasempresariais #gestaodepassivos #mentalidade"
+l6_t_tw_083,l6_t_tw_083_adiado,2027-03-12T09:30:00,reel_teste,ia/l6_tw_083.mp4|tw/tw_083.jpg,"Pode ser ligar para um credor, fechar uma proposta ou organizar a pasta de documentos. Uma tarefa-chave resolvida cedo costuma destravar as outras. Antes de abrir o e-mail, escolha a sua e comece por ela.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#prioridades #produtividade #planejamento #dividasempresariais #gestaoempresarial"
+l6_t_info_405,l6_t_info_405_adiado,2027-03-12T11:30:00,reel_teste,ia/l6_info_405.mp4|info/info_405.jpg,"Melhorar uma coisa pequena por semana, como um processo, um modelo de e-mail ou uma planilha, soma 52 ajustes em um ano. Pouco de cada vez muda a rotina inteira sem pesar no dia a dia.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#trabalho #constancia #disciplina #advocacia #produtividade"
+l6_t_tw_084,l6_t_tw_084_adiado,2027-03-13T09:30:00,reel_teste,ia/l6_tw_084.mp4|tw/tw_084.jpg,"A agenda mostra o que você valoriza de verdade. Se está cheia de reunião sem pauta e com pouco espaço para o que traz resultado, vale rever. Reserve horários fixos para as atividades que fazem seu negócio ou sua carreira andar.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#agenda #gestaodotempo #prioridades #advocacia #empresario"
+v3_l5_v02_app_teste,v3_l5_v02_app_teste_adiado,2027-03-13T11:30:00,reel_teste,ia/l5_v02_app.mp4|ia/l5_v02_app_capa.jpg,"Esse prompt virou um app no meu computador. O Claude Desktop agora instala artefatos como aplicativo (beta, Mac e Windows, todos os planos). Exemplo ilustrativo.
+
+Fonte: claude.com/changelog (24/11/2026).
+
+Salva para usar depois.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#claudeai #inteligenciaartificial #advocacia #produtividade #advogados"
+l6_t_info_406,l6_t_info_406_adiado,2027-03-14T09:30:00,reel_teste,ia/l6_info_406.mp4|info/info_406.jpg,"Na conversa difícil com cliente ou credor, o tom abre portas que o argumento sozinho fecha. Posso ter razão e ainda assim falar com calma. Respeito não enfraquece a posição de ninguém.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#respeito #comunicacao #negociacaodedividas #advocacia #confianca"
+l6_t_tw_085,l6_t_tw_085_adiado,2027-03-14T11:30:00,reel_teste,ia/l6_tw_085.mp4|tw/tw_085.jpg,"Tarefa que fica só na cabeça pesa e atrapalha o foco. Coloque tudo no papel e depois risque o que não faz diferença. O que sobra é o que de fato precisa de você, e fica mais fácil começar.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#organizacao #planejamento #listadetarefas #mentalidade #financaspj"
+l6_t_info_407,l6_t_info_407_adiado,2027-03-15T09:30:00,reel_teste,ia/l6_info_407.mp4|info/info_407.jpg,"Taxa menor chama atenção, mas não conta a história inteira. Antes de levar a dívida para outro banco, some tarifas, prazo e total pago nas duas propostas e compare.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#portabilidade #custototal #credito #gestaodepassivos #dividasempresariais"
+l6_t_tw_086,l6_t_tw_086_adiado,2027-03-15T11:30:00,reel_teste,ia/l6_tw_086.mp4|tw/tw_086.jpg,"Nas redes parece que todo mundo chega rápido, mas o que você vê é o resultado, não os anos de bastidor lendo casos e refazendo trabalho. O reconhecimento vem depois. Construa primeiro a competência que vai sustentar o seu nome.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#competencia #estudo #reconhecimento #advocacia #mentalidade"
+l6_t_info_408,l6_t_info_408_adiado,2027-03-16T09:30:00,reel_teste,ia/l6_info_408.mp4|info/info_408.jpg,"Fiador não é, em regra, o primeiro da fila. O art. 827 do Código Civil dá ao fiador cobrado o direito de pedir que, antes, sejam executados os bens do devedor. O que muda tudo é como o contrato descreve essa fiança, por isso eu leio o documento inteiro primeiro.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#fianca #fiador #garantias #direitobancario #gestaodepassivos"
+l6_t_tw_090,l6_t_tw_090_adiado,2027-03-16T11:30:00,reel_teste,ia/l6_tw_090.mp4|tw/tw_090.jpg,"Quem recomeça um negócio, uma carreira ou a vida financeira leva junto a experiência, os contatos e os erros que já conhece. Isso tem valor. Você não está no zero, está no começo de uma versão mais preparada.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#recomecar #resiliencia #aprendizado #gestaodepassivos #mentalidade"
+v3_l5_v03_sigilo_teste,v3_l5_v03_sigilo_teste_adiado,2027-03-17T09:30:00,reel_teste,ia/l5_v03_sigilo.mp4|ia/l5_v03_sigilo_capa.jpg,"5 coisas que eu nunca colo na IA. Troque nomes por códigos: a análise sai igual e o sigilo fica com você.
+
+Base: Código de Ética e Disciplina da OAB, arts. 35 a 38.
+
+Salva para usar depois.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#sigiloprofissional #advocacia #lgpd #inteligenciaartificial #advogados"
+l6_t_info_419,l6_t_info_419_adiado,2027-03-17T11:30:00,reel_teste,ia/l6_info_419.mp4|info/info_419.jpg,"Meta como 'vender mais' não diz nada. Uma meta com número, prazo e responsável vira tarefa e dá para acompanhar semana a semana. Quem mede consegue ajustar a rota.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#metas #trabalho #organizacao #empresarios #disciplina"
+l6_t_info_427,l6_t_info_427_adiado,2027-03-18T09:30:00,reel_teste,ia/l6_info_427.mp4|info/info_427.jpg,"Se o banco dá mais prazo ao devedor sem o consentimento do fiador, o art. 838 do Código Civil pode desobrigá-lo, mesmo sendo solidário. Mas contratos bancários costumam ter cláusulas sobre esse tema, então não dá para concluir nada sem ler o documento. O primeiro passo é conseguir o contrato inteiro.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#fiador #moratoria #garantias #direitobancario #dividasempresariais"
+v3_l5_v04_diabo_teste,v3_l5_v04_diabo_teste_adiado,2027-03-18T11:30:00,reel_teste,ia/l5_v04_diabo.mp4|ia/l5_v04_diabo_capa.jpg,"Antes de protocolar, peça para a IA atacar a sua peça, como o advogado da parte contrária. Depois, confira cada ponto nos autos. Exemplo ilustrativo.
+
+Salva para usar depois.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#advocacia #peticao #processocivil #claudeai #advogados"
+l6_t_tw_108,l6_t_tw_108_adiado,2027-03-19T09:30:00,reel_teste,ia/l6_tw_108.mp4|tw/tw_108.jpg,"Nas primeiras semanas de um hábito novo, tudo exige esforço e parece que nada anda. Com repetição, ele deixa de depender da sua vontade e passa a fazer parte do dia. Isso vale para anotar despesa, revisar prazo ou estudar um pouco.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#habitos #disciplina #constancia #financaspj #empreendedorismo"
+v3_l5_v05_cliente_teste,v3_l5_v05_cliente_teste_adiado,2027-03-19T11:30:00,reel_teste,ia/l5_v05_cliente.mp4|ia/l5_v05_cliente_capa.jpg,"Decisão traduzida para o cliente em linguagem simples, sem promessa. A IA faz o rascunho; a mensagem final é sua. Exemplo ilustrativo.
+
+Salva para usar depois.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#advocacia #atendimento #clientes #inteligenciaartificial #advogados"
+l6_t_tw_113,l6_t_tw_113_adiado,2027-03-20T09:30:00,reel_teste,ia/l6_tw_113.mp4|tw/tw_113.jpg,"O jeito que deu certo há cinco anos pode já não servir para a empresa de hoje. Mudar processo, preço ou forma de atender dá receio, mas ficar parado também tem custo. Evoluir é manter o que importa e revisar o resto.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#mudanca #evolucao #inovacao #mentalidade #gestaoempresarial"
+l6_t_tw_118,l6_t_tw_118_adiado,2027-03-20T11:30:00,reel_teste,ia/l6_tw_118.mp4|tw/tw_118.jpg,"Quem escreve peça ou contrato sabe como um número trocado ou uma palavra errada muda o sentido de tudo. A terceira leitura é a que pega o que as duas primeiras deixaram passar. Revisar dá trabalho, mas custa menos que corrigir depois.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#revisao #atencaoaosdetalhes #advocacia #gestaodepassivos #dividasempresariais"
+v3_l5_v06_fonte_teste,v3_l5_v06_fonte_teste_adiado,2027-03-21T09:30:00,reel_teste,ia/l5_v06_fonte.mp4|ia/l5_v06_fonte_capa.jpg,"A IA citou um julgado. Ele existe? Confira na fonte oficial: lei no Planalto, súmula e tema no STF e no STJ, julgado no site do tribunal.
+
+Salva para usar depois.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#jurisprudencia #advocacia #inteligenciaartificial #pesquisajuridica #advogados"
+l6_t_tw_123,l6_t_tw_123_adiado,2027-03-21T11:30:00,reel_teste,ia/l6_tw_123.mp4|tw/tw_123.jpg,"Abrir uma negociação difícil, olhar a situação das dívidas de frente, mudar o rumo da empresa: o medo vem junto. Esperar ele sumir pode levar anos. Dá para agir com ele do lado, um passo de cada vez.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#coragem #medo #acao #empresario #financaspj"
+l6_t_info_459,l6_t_info_459_adiado,2027-03-22T09:30:00,reel_teste,ia/l6_info_459.mp4|info/info_459.jpg,"Pagar a entrada sem ter o texto do acordo em mãos deixa a conversa solta. O ideal é ter o documento antes e, se já pagou, juntar proposta, comprovante e protocolo. Cobrar por escrito ajuda a registrar tudo.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#acordo #negociacaodedividas #comprovante #protocolo #dividasempresariais"
+v3_l5_v07_projetos_teste,v3_l5_v07_projetos_teste_adiado,2027-03-22T11:30:00,reel_teste,ia/l5_v07_projetos.mp4|ia/l5_v07_projetos_capa.jpg,"Um projeto por caso no Claude: código no nome, documentos e instruções escritas uma vez só.
+
+Salva para usar depois.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#claudeai #organizacao #advocacia #produtividade #advogados"
+l6_t_info_465,l6_t_info_465_adiado,2027-03-23T09:30:00,reel_teste,ia/l6_info_465.mp4|info/info_465.jpg,"Pagamento que não aparece no sistema acontece. Quem guarda comprovante e protocolo resolve muito mais rápido. Peça a conferência por escrito e leve os documentos, com calma.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#comprovante #protocolo #pagamento #gestaodepassivos #dividasempresariais"
+l6_t_info_471,l6_t_info_471_adiado,2027-03-23T11:30:00,reel_teste,ia/l6_info_471.mp4|info/info_471.jpg,"Troca de gerente é um momento de atenção. Combinados só de palavra podem se perder no caminho. Peça a confirmação por escrito da proposta anterior e guarde as mensagens.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#negociacaodedividas #protocolo #direitobancario #gestaodepassivos #relacionamentobancario"
+v3_l5_v08_prompt_teste,v3_l5_v08_prompt_teste_adiado,2027-03-24T09:30:00,reel_teste,ia/l5_v08_prompt.mp4|ia/l5_v08_prompt_capa.jpg,"O pedido em 4 partes: o quê, formato, limite e depois. Salve nas instruções do projeto.
+
+Salva para usar depois.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#prompt #inteligenciaartificial #advocacia #claudeai #advogados"
+l6_t_tw_147,l6_t_tw_147_adiado,2027-03-24T11:30:00,reel_teste,ia/l6_tw_147.mp4|tw/tw_147.jpg,"Quase toda conquista começa com um desconforto bobo: levantar quando dá vontade de ficar. Não é sobre acordar às cinco, e sim sobre cumprir o que você decidiu para o seu dia. A primeira vitória é sair de baixo do cobertor.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#disciplina #acordarcedo #rotina #empresario #financaspj"
+v3_l5_v09_resumo_teste,v3_l5_v09_resumo_teste_adiado,2027-03-25T09:30:00,reel_teste,ia/l5_v09_resumo.mp4|ia/l5_v09_resumo_capa.jpg,"Processo longo? Divida em partes e peça um resumo por parte, com a página de cada item. Exemplo ilustrativo.
+
+Salva para usar depois.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#processocivil #advocacia #inteligenciaartificial #produtividade #advogados"
+l6_t_info_485,l6_t_info_485_adiado,2027-03-25T11:30:00,reel_teste,ia/l6_info_485.mp4|info/info_485.jpg,"Ter várias dívidas com taxas diferentes esconde o custo real. Multiplique cada taxa pelo saldo da dívida, some tudo e divida pelo saldo total: é a taxa média ponderada. Ela mostra quais contratos mais pesam.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#juros #perfildeendividamento #taxamedia #gestaodepassivos #dividasempresariais"
+l6_t_tw_162,l6_t_tw_162_adiado,2027-03-26T09:30:00,reel_teste,ia/l6_tw_162.mp4|tw/tw_162.jpg,"Um curso, um livro ou uma conversa com alguém mais experiente sempre rendem alguma coisa. O risco está em se acomodar e achar que o que você sabe basta. O mercado e a lei seguem mudando, e quem para de aprender fica para trás.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#aprendizado #estudo #mentalidade #gestaoempresarial #empresario"
+v3_l5_v10_contrato_teste,v3_l5_v10_contrato_teste_adiado,2027-03-26T11:30:00,reel_teste,ia/l5_v10_contrato.mp4|ia/l5_v10_contrato_capa.jpg,"Compare duas versões do contrato e veja só o que mudou, com cláusula e página. Exemplo ilustrativo.
+
+Salva para usar depois.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#contratos #direitobancario #advocacia #inteligenciaartificial #advogados"
+l6_t_info_501,l6_t_info_501_adiado,2027-03-27T09:30:00,reel_teste,ia/l6_info_501.mp4|info/info_501.jpg,"Perfil que aparece do nada dizendo ser do banco e oferecendo desconto merece desconfiança. O caminho seguro é buscar o canal oficial por conta própria e conferir a oferta antes de pagar. Pressa e link são sinais de atenção.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#golpe #falsoacordo #perfilfalso #negociacaodedividas #gestaodepassivos"
+v3_l5_v11_ata_teste,v3_l5_v11_ata_teste_adiado,2027-03-27T11:30:00,reel_teste,ia/l5_v11_ata.mp4|ia/l5_v11_ata_capa.jpg,"Da anotação à ata em um pedido: decisões, pendências, responsável e prazo combinado. Se for gravar a reunião, avise e peça a concordância de todos. Exemplo ilustrativo.
+
+Salva para usar depois.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#advocacia #reunioes #produtividade #inteligenciaartificial #advogados"
+v3_l5_v12_cobranca_teste,v3_l5_v12_cobranca_teste_adiado,2027-03-28T09:30:00,reel_teste,ia/l5_v12_cobranca.mp4|ia/l5_v12_cobranca_capa.jpg,"Cobrar honorários sem climão: e-mail cordial e firme, com valor, nova data e um próximo passo claro. Exemplo ilustrativo.
+
+Salva para usar depois.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#honorarios #gestaojuridica #advocacia #inteligenciaartificial #advogados"
+v3_l5_v13_whatsapp_teste,v3_l5_v13_whatsapp_teste_adiado,2027-03-28T11:30:00,reel_teste,ia/l5_v13_whatsapp.mp4|ia/l5_v13_whatsapp_capa.jpg,"“Doutor, e o meu processo?” Modelos de resposta, sim; envio automático, não. Quem confere a fase do processo e envia é você. Exemplo ilustrativo.
+
+Salva para usar depois.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#atendimento #whatsapp #advocacia #inteligenciaartificial #advogados"
+v3_l5_v14_planilha_teste,v3_l5_v14_planilha_teste_adiado,2027-03-29T09:30:00,reel_teste,ia/l5_v14_planilha.mp4|ia/l5_v14_planilha_capa.jpg,"Sua lista de processos vira planilha em um pedido. A planilha organiza as datas que você informou; prazo se confere no sistema do tribunal. Exemplo ilustrativo.
+
+Salva para usar depois.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#excel #organizacao #advocacia #claudeai #advogados"
+v3_l5_v15_muse_teste,v3_l5_v15_muse_teste_adiado,2027-03-29T11:30:00,reel_teste,ia/l5_v15_muse.mp4|ia/l5_v15_muse_capa.jpg,"O Muse, IA da Meta, entrou nas DMs do Instagram em 24/11 nos EUA, Canadá, México, Japão e Singapura. No Brasil, ainda não. Detalhe de caso de cliente não se trata por DM.
+
+Salva para usar depois.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#instagram #inteligenciaartificial #advocacia #privacidade #advogados"
+v3_l5_v16_agenda_teste,v3_l5_v16_agenda_teste_adiado,2027-03-30T09:30:00,reel_teste,ia/l5_v16_agenda.mp4|ia/l5_v16_agenda_capa.jpg,"Segunda, 8h, e a semana já resumida: tarefa agendada no Claude com agenda e e-mail conectados (planos pagos). O resumo não substitui o controle de prazos. Exemplo ilustrativo.
+
+Salva para usar depois.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#claudeai #produtividade #advocacia #rotina #advogados"
+l6_t_tw_273,l6_t_tw_273_adiado,2027-03-30T11:30:00,reel_teste,ia/l6_tw_273.mp4|tw/tw_273.jpg,"Quando ninguém está olhando, você erra mais, testa mais e corrige sem vergonha. É assim que o aprendizado acontece. Reserve um tempo para estudar ou praticar sem mostrar para ninguém, e só divulgue quando tiver algo sólido.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#treino #evolucao #bastidores #mentalidade #empreendedorismo"
+v3_l5_v17_arquivos_teste,v3_l5_v17_arquivos_teste_adiado,2027-03-31T09:30:00,reel_teste,ia/l5_v17_arquivos.mp4|ia/l5_v17_arquivos_capa.jpg,"Nome de arquivo que a IA acha de primeira: código do cliente, tipo, parte e data. Exemplo ilustrativo.
+
+Salva para usar depois.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#organizacao #advocacia #googledrive #produtividade #advogados"
+l6_t_ex_l4_06,l6_t_ex_l4_06_adiado,2027-03-31T11:30:00,reel_teste,ia/l6_ex_l4_06.mp4|info/ex_l4_06.jpg,"O que olhar no contrato antes de assinar: valor total a pagar, juros e custo total, prazo e vencimento, multa por atraso. A parcela sozinha não conta a história toda.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#antesdeassinar #contratosbancarios #custoefetivototal #direitobancario #empresarios"
+l6_t_ex_l4_26,l6_t_ex_l4_26_adiado,2027-04-01T09:30:00,reel_teste,ia/l6_ex_l4_26.mp4|info/ex_l4_26.jpg,"Em qualquer contato com o banco, peça o número do protocolo e anote data e nome de quem atendeu. Parece detalhe, mas ajuda muito depois.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#protocolo #atendimentobancario #direitobancario #direitodoconsumidor #organizacao"
+l6_t_tw_274,l6_t_tw_274_adiado,2027-04-01T11:30:00,reel_teste,ia/l6_tw_274.mp4|tw/tw_274.jpg,"Força não é aparentar que está tudo bem. Em fase de aperto financeiro, sentir o peso é normal. O que ajuda é fazer o que está ao alcance naquele dia: uma ligação, um documento, uma conta. Um passo de cada vez já é caminho.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#forcaemocional #resiliencia #superacao #dividasempresariais #empreendedorismo"
+l6_t_tw_275,l6_t_tw_275_adiado,2027-04-02T09:30:00,reel_teste,ia/l6_tw_275.mp4|tw/tw_275.jpg,"Querer ver mudança grande em três semanas leva à frustração. A evolução, seja na carreira, nas finanças ou na empresa, aparece em trimestres e anos. Divida a meta em etapas e comemore o progresso intermediário.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#evolucao #longoprazo #metas #empreendedorismo #mentalidade"
+l6_t_tw_276,l6_t_tw_276_adiado,2027-04-02T11:30:00,reel_teste,ia/l6_tw_276.mp4|tw/tw_276.jpg,"Quando um plano não funciona de primeira, a tentação é abandonar. Antes disso, veja o que dá para ajustar: preço, método, horário, estratégia. O objetivo continua o mesmo, só o caminho muda. Dê tempo suficiente para o ajuste mostrar efeito.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#ajustes #persistencia #planejamento #empreendedorismo #gestaoempresarial"
+l6_t_tw_277,l6_t_tw_277_adiado,2027-04-03T09:30:00,reel_teste,ia/l6_tw_277.mp4|tw/tw_277.jpg,"Sem meta definida, todo gasto e todo convite parecem boa ideia. Com meta clara, como quitar uma dívida em doze meses, fica fácil recusar o que desvia. Escreva seu objetivo com número e prazo e deixe num lugar visível.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#objetivos #clareza #metas #dividasempresariais #empreendedorismo"
+l6_t_tw_278,l6_t_tw_278_adiado,2027-04-03T11:30:00,reel_teste,ia/l6_tw_278.mp4|tw/tw_278.jpg,"Às vezes o cliente quer uma saída rápida, e o melhor é explicar que ela não existe ou que tem risco. Dizer isso exige coragem, mas é o que mantém a confiança. Estudar sempre e assumir o que se faz é a base do trabalho.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#responsabilidade #etica #estudo #advocacia #direito"
+v3_l5_v18_bacen_teste,v3_l5_v18_bacen_teste_adiado,2027-04-04T09:30:00,reel_teste,ia/l5_v18_bacen.mp4|ia/l5_v18_bacen_capa.jpg,"A taxa do contrato está acima da média? O Banco Central publica as taxas médias por instituição e modalidade. A média é referência, não conclusão. Exemplo ilustrativo.
+
+Salva para usar depois.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#direitobancario #bancocentral #advocacia #gestaodepassivos #advogados"
+l6_t_tw_279,l6_t_tw_279_adiado,2027-04-04T11:30:00,reel_teste,ia/l6_tw_279.mp4|tw/tw_279.jpg,"Se eu digo que algo é certo e depois não acontece, perco a confiança da pessoa. Por isso falo sempre dos riscos e do que pode dar errado, além do que pode dar certo. Para quem empreende vale igual: prometa só o que dá para entregar.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#transparencia #confianca #atendimento #advocacia #empreendedorismo"
+l6_t_tw_280,l6_t_tw_280_adiado,2027-04-05T09:30:00,reel_teste,ia/l6_tw_280.mp4|tw/tw_280.jpg,"Quando o cansaço bate, pensar no projeto inteiro pesa demais. Reduza para o próximo passo: abrir o arquivo, mandar uma mensagem, conferir uma conta. Feito isso, o seguinte fica mais leve. Repetido todo dia, vira costume.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#habitos #pequenospassos #motivacao #empreendedorismo #mentalidade"
+l6_t_tw_281,l6_t_tw_281_adiado,2027-04-05T11:30:00,reel_teste,ia/l6_tw_281.mp4|tw/tw_281.jpg,"Papelada, prazo, reunião chata, ajuste de planilha. O processo raramente rende foto, mas é onde o trabalho acontece. Se você está numa fase pouco glamourosa, mantenha o foco, porque é aqui que se constrói o que vem depois.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#processo #bastidores #trabalhobemfeito #empreendedorismo #advocacia"
+l6_t_tw_282,l6_t_tw_282_adiado,2027-04-06T09:30:00,reel_teste,ia/l6_tw_282.mp4|tw/tw_282.jpg,"Segunda tem motivação, sexta tem alívio, mas é no meio da semana que a rotina é testada. Tente fazer o básico mesmo nos dias sem graça. São esses dias comuns que somam a maior parte do ano.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#constancia #rotina #disciplina #empreendedorismo #mentalidade"
+l6_t_tw_283,l6_t_tw_283_adiado,2027-04-06T11:30:00,reel_teste,ia/l6_tw_283.mp4|tw/tw_283.jpg,"Esperar uma data redonda para começar é só mais uma forma de adiar. Dá para começar hoje com algo pequeno: uma conta organizada, uma hora de estudo, uma conversa pendente. Marcar o início para hoje tira o peso do recomeço.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#procrastinacao #mudanca #comecar #empreendedorismo #mentalidade"
+l6_t_ex_l4_21,l6_t_ex_l4_21_adiado,2027-04-07T09:30:00,reel_teste,ia/l6_ex_l4_21.mp4|info/ex_l4_21.jpg,"Ao antecipar parcelas de um empréstimo ou financiamento, você tem direito à redução proporcional dos juros. Peça a conta por escrito e compare antes de pagar.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#antecipacaodeparcelas #reducaodejuros #direitodoconsumidor #direitobancario #financiamento"
+l6_t_tw_284,l6_t_tw_284_adiado,2027-04-07T11:30:00,reel_teste,ia/l6_tw_284.mp4|tw/tw_284.jpg,"A decisão tomada na véspera, com a primeira tarefa já definida, tira a negociação com a preguiça. De manhã você só executa. Funciona para pagar conta, ligar para uma cobrança ou estudar: decida antes, execute depois.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#rotinamatinal #decisoes #disciplina #empreendedorismo #mentalidade"
+l6_t_ex_l4_22,l6_t_ex_l4_22_adiado,2027-04-08T09:30:00,reel_teste,ia/l6_ex_l4_22.mp4|info/ex_l4_22.jpg,"Depois de pagar o acordo: guarde o recibo, veja se a dívida foi baixada, acompanhe seu nome nos birôs de crédito e peça a carta de quitação, se precisar.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#cartadequitacao #quitacao #acordobancario #financasempresariais #dividasempresariais"
+l6_t_tw_285,l6_t_tw_285_adiado,2027-04-08T11:30:00,reel_teste,ia/l6_tw_285.mp4|tw/tw_285.jpg,"Aquela conversa com o banco, a revisão de contratos antigos, a primeira vez falando em público: tudo incomoda, mas é onde se aprende. Escolha um desafio por mês, pequeno o bastante para encarar, e vá aumentando aos poucos.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#crescimento #desafios #zonadeconforto #empreendedorismo #gestaodepassivos"
+l6_t_ex_l4_24,l6_t_ex_l4_24_adiado,2027-04-09T09:30:00,reel_teste,ia/l6_ex_l4_24.mp4|info/ex_l4_24.jpg,"Antes de assinar, não tenha pressa: confira o valor total, os juros e o prazo, e leve uma cópia do contrato para casa.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#antesdeassinar #contratos #creditoempresarial #direitobancario #empresarios"
+l6_t_tw_286,l6_t_tw_286_adiado,2027-04-09T11:30:00,reel_teste,ia/l6_tw_286.mp4|tw/tw_286.jpg,"Concorrente com dez anos de mercado tem uma estrutura que você ainda não tem, e tudo bem. Um bom parâmetro é a sua própria evolução: o caixa está mais organizado do que no mês passado? Aprendeu algo novo? Então está avançando.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#comparacao #evolucao #progresso #empreendedorismo #mentalidade"
+l6_t_ex_l4_25,l6_t_ex_l4_25_adiado,2027-04-10T09:30:00,reel_teste,ia/l6_ex_l4_25.mp4|info/ex_l4_25.jpg,"Com comprovante, você prova em minutos que pagou. Sem comprovante, fica dependendo da palavra de alguém. Guarde sempre.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#comprovantedepagamento #quitacao #organizacaofinanceira #direitoempresarial #educacaofinanceira"
+l6_t_tw_287,l6_t_tw_287_adiado,2027-04-10T11:30:00,reel_teste,ia/l6_tw_287.mp4|tw/tw_287.jpg,"Errou um cálculo, perdeu um prazo, contratou mal? Em vez de se culpar, pergunte onde o processo falhou e o que muda para não repetir. Montar um checklist depois do erro ajuda bastante. A culpa gasta energia sem resolver nada.
+
+Leonardo Rezende
+Especialista em dívidas empresariais
+
+#erros #aprendizado #mentalidadedecrescimento #empreendedorismo #gestaoempresarial"

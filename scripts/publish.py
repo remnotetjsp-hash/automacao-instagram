@@ -97,6 +97,17 @@ def preparar(rows):
     mudou = False
     ok = [r for r in rows if not (r.get("id") or "").startswith(("<<<<<<<", "=======", ">>>>>>>")) and (r.get("id") or "").strip()]
     if len(ok) != len(rows): rows[:] = ok; mudou = True
+    # linhas repetidas (mesmo id) nunca devem existir: mantem a publicada, senao a primeira
+    vistos = {}; unicas = []
+    for r in rows:
+        k = r["id"]
+        if k in vistos:
+            if r["status"] == "publicado" and vistos[k]["status"] != "publicado":
+                unicas[unicas.index(vistos[k])] = r; vistos[k] = r
+            continue
+        vistos[k] = r; unicas.append(r)
+    if len(unicas) != len(rows):
+        print("removidas", len(rows) - len(unicas), "linhas repetidas"); rows[:] = unicas; mudou = True
     qdir = os.path.dirname(FILA)
     # plano novo (queue/plano.csv): substitui TODA a fila pendente antiga (ids que não começam com "v3_").
     # Os ids do plano começam com "v3_"; depois de aplicado, nada mais muda (idempotente).

@@ -15,6 +15,9 @@ import os, json, urllib.request, urllib.parse
 u = "https://graph.instagram.com/v22.0/me?" + urllib.parse.urlencode({"fields": "username", "access_token": os.environ.get("IG_TOKEN", "")})
 try:
     print("token do Instagram: ok, conta @" + json.load(urllib.request.urlopen(u, timeout=30))["username"])
+    q = "https://graph.instagram.com/v22.0/" + os.environ.get("IG_USER_ID", "") + "?" + urllib.parse.urlencode({"fields": "content_publishing_limit{config,quota_usage}", "access_token": os.environ.get("IG_TOKEN", "")})
+    d = json.load(urllib.request.urlopen(q, timeout=30))["content_publishing_limit"]["data"][0]
+    print("cota de publicacao: teto", d["config"]["quota_total"], "por", d["config"]["quota_duration"], "segundos; usados", d["quota_usage"])
 except Exception as e:
     corpo = e.read().decode("utf-8", "replace")[:300] if hasattr(e, "read") else str(e)
     print("token do Instagram: ERRO", corpo)

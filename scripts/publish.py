@@ -41,7 +41,16 @@ def http(method, path, params=None):
 def cota_restante():
     try:
         r = http("GET", f"{UID}/content_publishing_limit", {"fields": "quota_usage,config"})
-        d = r["data"][0]; return d["config"]["quota_total"] - d["quota_usage"]
+        d = r["data"][0]
+        txt = f"teto {d['config']['quota_total']} por {d['config']['quota_duration']}s; usados {d['quota_usage']} em {datetime.now(SP):%d/%m %H:%M}"
+        print("cota de publicacao:", txt)
+        try:  # grava no repositorio para dar para conferir depois
+            import subprocess
+            cam = os.path.abspath(os.path.join(os.path.dirname(FILA), "cota.txt"))
+            open(cam, "w", encoding="utf-8").write(txt + "\n")
+            subprocess.run(["git", "add", cam], cwd=os.path.dirname(os.path.dirname(cam)), capture_output=True)
+        except Exception: pass
+        return d["config"]["quota_total"] - d["quota_usage"]
     except Exception as e:
         print("aviso: não consegui ler a cota:", e); return 100
 

@@ -58,7 +58,8 @@ while [ "$(date +%s)" -lt "$FIM" ]; do
   # conta 2 (@leonardo_rezende.adv): fila propria em queue2/, cota propria de 50/dia
   if [ -n "$IG_TOKEN_2" ] && [ -f queue2/fila.csv ]; then
     FILA=queue2/fila.csv IG_USER_ID="$IG_USER_ID_2" IG_TOKEN="$IG_TOKEN_2" \
-      python3 scripts/publish.py || echo "robô da conta 2 falhou nesta volta"
+            API_BASE=https://graph.facebook.com/v22.0 \
+            python3 scripts/publish.py || echo "robô da conta 2 falhou nesta volta"
   fi
   python3 scripts/metricas.py || true
   salvar

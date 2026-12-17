@@ -29,6 +29,8 @@ jobs:
           IG_TOKEN_2: ${{ secrets.IG_TOKEN_2 }}
           IG_USER_ID_3: ${{ secrets.IG_USER_ID_3 }}
           IG_TOKEN_3: ${{ secrets.IG_TOKEN_3 }}
+          IG_USER_ID_4: ${{ secrets.IG_USER_ID_4 }}
+          IG_TOKEN_4: ${{ secrets.IG_TOKEN_4 }}
           MEDIA_BASE_URL: https://raw.githubusercontent.com/${{ github.repository }}/main/media
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           DURACAO_MIN: ${{ inputs.duracao_min || '340' }}

@@ -27,7 +27,10 @@ salvar() {
   git add queue/fila.csv
   git add queue/metricas.csv queue/metricas_conta.csv 2>/dev/null || true
   git add queue2/fila.csv queue2/cota.txt 2>/dev/null || true
-  git add queue3/fila.csv queue3/cota.txt 2>/dev/null || true
+  git add queue3/fila.csv 2>/dev/null || true
+  git add queue3/cota.txt 2>/dev/null || true
+  git add queue4/fila.csv 2>/dev/null || true
+  git add queue4/cota.txt 2>/dev/null || true
   if ! git diff --cached --quiet; then
     git commit -q -m "status da fila"
     for i in 1 2 3; do git pull --rebase --autostash -q origin main && git push -q origin HEAD:main && break; sleep 5; done
@@ -67,6 +70,12 @@ while [ "$(date +%s)" -lt "$FIM" ]; do
     FILA=queue3/fila.csv IG_USER_ID="$IG_USER_ID_3" IG_TOKEN="$IG_TOKEN_3" \
             API_BASE=https://graph.facebook.com/v22.0 \
             python3 scripts/publish.py || echo "robô da conta 3 falhou nesta volta"
+  fi
+  # conta 4 (@advogado.leorezende): fila propria em queue4/
+  if [ -n "$IG_TOKEN_4" ] && [ -f queue4/fila.csv ]; then
+    FILA=queue4/fila.csv IG_USER_ID="$IG_USER_ID_4" IG_TOKEN="$IG_TOKEN_4" \
+            API_BASE=https://graph.facebook.com/v22.0 \
+            python3 scripts/publish.py || echo "robô da conta 4 falhou nesta volta"
   fi
   python3 scripts/metricas.py || true
   salvar

@@ -26,6 +26,7 @@ FIM=$(( $(date +%s) + ${DURACAO_MIN:-340} * 60 ))
 salvar() {
   git add queue/fila.csv
   git add queue/metricas.csv queue/metricas_conta.csv 2>/dev/null || true
+  git add queue2/fila.csv queue2/cota.txt 2>/dev/null || true
   if ! git diff --cached --quiet; then
     git commit -q -m "status da fila"
     for i in 1 2 3; do git pull --rebase --autostash -q origin main && git push -q origin HEAD:main && break; sleep 5; done
@@ -54,6 +55,11 @@ while [ "$(date +%s)" -lt "$FIM" ]; do
   git pull --rebase --autostash -q origin main || true
   importar
   python3 scripts/publish.py || echo "robô falhou nesta volta"
+  # conta 2 (@leonardo_rezende.adv): fila propria em queue2/, cota propria de 50/dia
+  if [ -n "$IG_TOKEN_2" ] && [ -f queue2/fila.csv ]; then
+    FILA=queue2/fila.csv IG_USER_ID="$IG_USER_ID_2" IG_TOKEN="$IG_TOKEN_2" \
+      python3 scripts/publish.py || echo "robô da conta 2 falhou nesta volta"
+  fi
   python3 scripts/metricas.py || true
   salvar
   sleep 240

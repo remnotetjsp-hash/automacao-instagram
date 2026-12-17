@@ -25,6 +25,8 @@ jobs:
         env:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID_2: ${{ secrets.IG_USER_ID_2 }}
+          IG_TOKEN_2: ${{ secrets.IG_TOKEN_2 }}
           MEDIA_BASE_URL: https://raw.githubusercontent.com/${{ github.repository }}/main/media
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           DURACAO_MIN: ${{ inputs.duracao_min || '340' }}

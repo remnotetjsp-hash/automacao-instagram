@@ -4435,7 +4435,7 @@ l8_tw_330,2026-12-18T05:30:00,imagem,tw/tw_330.jpg,"Numa negociação com banco,
 Leonardo Rezende
 Especialista em dívidas empresariais
 
-#sabedoria #paciencia #decisoes #negociacao #gestaodepassivos",pendente,,0,
+#sabedoria #paciencia #decisoes #negociacao #gestaodepassivos",erro,,1,"HTTP 400: {""error"":{""message"":""User access is restricted"",""type"":""OAuthException"",""code"":25,""error_subcode"":2207050,""is_transient"":false,""error_user_title"":""User is restricted"",""error_user_msg"":""The Instagram account is restricted."",""fbtrace_id"":""A7sbiMx8syZgND7z7fCx566""}}"
 l8_tw_331,2026-12-18T05:52:00,imagem,tw/tw_331.jpg,"Planejar o dia seguinte, deixar a pauta pronta e manter horário fixo tira a decisão das suas costas. Assim o trabalho acontece até no dia ruim. Estrutura vale mais do que empolgação passageira.
 
 Leonardo Rezende

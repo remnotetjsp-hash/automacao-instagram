@@ -1,1 +1,1 @@
-teto 100 por 86400s; usados 62 em 17/12 22:43
+teto 100 por 86400s; usados 65 em 17/12 22:50

@@ -1,9 +1,9 @@
 id,datetime,tipo,arquivo,legenda,status,post_id,tentativas,erro
 m1_001,2026-12-17T21:15:00,imagem,m1/m1_001.jpg,,publicado,17976345264207448,0,
 m1_002,2026-12-17T21:17:00,imagem,m1/m1_002.jpg,,publicado,18228858709339381,0,
-m1_003,2026-12-17T21:19:00,imagem,m1/m1_003.jpg,,pendente,,0,
-m1_004,2026-12-17T21:21:00,imagem,m1/m1_004.jpg,,pendente,,0,
-m1_005,2026-12-17T21:23:00,imagem,m1/m1_005.jpg,,pendente,,0,
+m1_003,2026-12-17T21:19:00,imagem,m1/m1_003.jpg,,publicado,18139430332665557,0,
+m1_004,2026-12-17T21:21:00,imagem,m1/m1_004.jpg,,publicado,18377734120300137,0,
+m1_005,2026-12-17T21:23:00,imagem,m1/m1_005.jpg,,publicado,18032569721875174,0,
 m1_006,2026-12-17T21:25:00,imagem,m1/m1_006.jpg,,pendente,,0,
 m1_007,2026-12-17T21:27:00,imagem,m1/m1_007.jpg,,pendente,,0,
 m1_008,2026-12-17T21:29:00,imagem,m1/m1_008.jpg,,pendente,,0,

@@ -10,8 +10,8 @@ Tipos: imagem | reel | carrossel (arquivo = caminhos separados por "|", de 2 a 1
   DRY_RUN=1                 só mostra o que faria
   API_BASE                  padrão https://graph.instagram.com/v22.0 (usado nos testes)
 """
-import csv, os, sys, time, json, urllib.parse, urllib.request, urllib.error
-from datetime import datetime
+import csv, os, sys, time, json, re, subprocess, urllib.parse, urllib.request, urllib.error
+from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
 SP = ZoneInfo("America/Sao_Paulo")
@@ -20,7 +20,8 @@ API = os.environ.get("API_BASE", "https://graph.instagram.com/v22.0").rstrip("/"
 UID = os.environ.get("IG_USER_ID", "")
 TOKEN = os.environ.get("IG_TOKEN", "")
 BASE = os.environ.get("MEDIA_BASE_URL", "")
-MAXRUN = int(os.environ.get("MAX_POR_EXECUCAO", "6"))
+# contas novas (graph.facebook.com): 1 post por volta (a vigia roda a cada 4 min) para nunca fazer rajada; conta 1: 6
+MAXRUN = int(os.environ.get("MAX_POR_EXECUCAO", "1" if "facebook.com" in API else "6"))
 DRY = os.environ.get("DRY_RUN") == "1"
 MAX_TENT = 3
 CAMPOS = ["id", "datetime", "tipo", "arquivo", "legenda", "status", "post_id", "tentativas", "erro"]
@@ -77,7 +78,7 @@ def publicar(row):
             esperar(cid); filhos.append(cid)
         pid = http("POST", f"{UID}/media", {"media_type": "CAROUSEL", "children": ",".join(filhos), "caption": row["legenda"]})["id"]
         esperar(pid)
-        return http("POST", f"{UID}/media_publish", {"creation_id": pid})["id"]
+        return publicar_final(pid)
     partes = [x for x in row["arquivo"].split("|") if x.strip()]
     url = url_midia(partes[0])
     p = {"caption": row["legenda"]}
@@ -94,7 +95,78 @@ def publicar(row):
         p.pop("cover_url")  # se a capa for recusada, publica sem capa
         cid = http("POST", f"{UID}/media", p)["id"]
     esperar(cid, video=row["tipo"] in ("reel", "reel_teste"))
-    return http("POST", f"{UID}/media_publish", {"creation_id": cid})["id"]
+    return publicar_final(cid)
+
+# ---------- proteção contra bloqueio por "suspeita de spam" (erro 2207051 / code 4) ----------
+def tipo_bloqueio(msg):
+    """Devolve (horas_de_pausa, motivo) se o erro é da CONTA (e não do post); senão None."""
+    m = msg or ""
+    if "2207051" in m or re.search(r'"code":\s*4\b', m): return 6, "restricao de atividade (spam) 2207051"
+    if "2207050" in m: return 3, "conta restrita/inativa 2207050"
+    if "Unsupported post request" in m or "missing permissions" in m: return 2, "objeto/permissao da conta"
+    if re.search(r'"code":\s*(190|102)\b', m): return 6, "token invalido/expirado"
+    return None
+
+def git_add(path):
+    try: subprocess.run(["git", "add", "-A", path], cwd=os.path.dirname(os.path.dirname(os.path.abspath(path))), capture_output=True)
+    except Exception: pass
+
+def caminho_bloq(): return os.path.join(os.path.dirname(FILA), "bloqueio.txt")
+
+def ler_bloqueio():
+    try:
+        for ln in open(caminho_bloq(), encoding="utf-8"):
+            if ln.startswith("ate="): return datetime.fromisoformat(ln.strip()[4:]).replace(tzinfo=SP)
+    except Exception: pass
+    return None
+
+def gravar_bloqueio(horas, motivo, erro=""):
+    ate = datetime.now(SP) + timedelta(hours=horas)
+    if DRY: return
+    open(caminho_bloq(), "w", encoding="utf-8").write(f"ate={ate:%Y-%m-%dT%H:%M:%S}\nmotivo={motivo}\nerro={erro[:200]}\n")
+    git_add(caminho_bloq())
+    print(f"PAUSA DA CONTA ate {ate:%d/%m %H:%M} ({motivo})")
+
+# rampa de retomada: nunca voltar de uma vez ao ritmo cheio. (quantidade de posts, segundos entre posts)
+RAMPA = [(30, 2880), (50, 1728), (70, 1234), (10**9, 864)]   # ~30/dia, 50/dia, 70/dia, depois 100/dia
+
+def retomar(rows, inicio=None):
+    """Reagenda TODOS os pendentes/erro em ritmo crescente, começando daqui a 5 min."""
+    t = (inicio or datetime.now(SP)) + timedelta(minutes=5)
+    alvo = [r for r in rows if r["status"] in ("pendente", "erro", "expirado") and not r["post_id"]]
+    alvo.sort(key=lambda r: (r["datetime"], r["id"]))
+    acum = 0
+    faixas = []
+    for n, g in RAMPA:
+        faixas.append((acum + n, g)); acum += n
+    for k, r in enumerate(alvo):
+        gap = next(g for lim, g in faixas if k < lim)
+        r["datetime"] = t.strftime("%Y-%m-%dT%H:%M:%S"); r["status"] = "pendente"; r["tentativas"] = "0"
+        t += timedelta(seconds=gap)
+    rows.sort(key=lambda r: r["datetime"])
+    print(f"RETOMADA em rampa: {len(alvo)} posts reagendados (30 -> 50 -> 70 -> 100 por dia)")
+    return len(alvo)
+
+def achar_recente(t0):
+    """Depois de um 403 no media_publish o Instagram às vezes publica mesmo assim. Confere antes de tentar de novo."""
+    try:
+        for m in http("GET", f"{UID}/media", {"fields": "id,timestamp", "limit": "3"}).get("data", []):
+            ts = datetime.strptime(m["timestamp"], "%Y-%m-%dT%H:%M:%S%z").timestamp()
+            if t0 - 90 <= ts <= time.time() + 60: return m["id"]
+    except Exception as e: print("aviso: nao consegui conferir posts recentes:", e)
+    return None
+
+def publicar_final(cid):
+    t0 = time.time()
+    try:
+        return http("POST", f"{UID}/media_publish", {"creation_id": cid})["id"]
+    except RuntimeError as e:
+        if tipo_bloqueio(str(e)):
+            time.sleep(20)
+            pid = achar_recente(t0)
+            if pid:
+                print("  (o Instagram deu erro, mas o post saiu mesmo: ", pid, ")"); return pid
+        raise
 
 def ler_csv(path):
     if not os.path.exists(path): return []
@@ -168,6 +240,19 @@ def main():
         print("PAUSA ativa: nada será publicado."); return
     if preparar(rows) and not DRY: salvar(rows)
     agora = datetime.now(SP)
+    # --- proteção de conta: pausa depois de bloqueio e retomada em rampa (só contas novas, graph.facebook.com) ---
+    qdir0 = os.path.dirname(FILA); bl = ler_bloqueio()
+    if bl and agora < bl:
+        print(f"{agora:%d/%m %H:%M} · conta em pausa até {bl:%d/%m %H:%M}: nada será publicado."); return
+    marca = os.path.join(qdir0, "rampa_v1.txt")
+    if "facebook.com" in API and ((bl and agora >= bl) or not os.path.exists(marca)) and not DRY:
+        retomar(rows)
+        open(marca, "w", encoding="utf-8").write(f"rampa aplicada em {agora:%Y-%m-%dT%H:%M:%S}\n"); git_add(marca)
+        if bl:
+            try: os.remove(caminho_bloq())
+            except Exception: pass
+            git_add(caminho_bloq())
+        salvar(rows); agora = datetime.now(SP)
     # posts pendentes atrasados há mais de 12 h (ex.: depois de uma pausa) não saem de uma vez: viram "expirado"
     exp = 0
     for r in rows:
@@ -192,6 +277,10 @@ def main():
             r["post_id"] = publicar(r); r["status"] = "publicado"; r["erro"] = ""
             print("  publicado:", r["post_id"])
         except Exception as e:
+            bloq = tipo_bloqueio(str(e))
+            if bloq:  # erro da CONTA, não do post: não gasta tentativa, não insiste, pausa a conta
+                r["erro"] = str(e)[:300]; print("  ERRO DA CONTA:", e)
+                gravar_bloqueio(bloq[0], bloq[1], str(e)); salvar(rows); break
             r["tentativas"] = str(int(r["tentativas"] or 0) + 1); r["status"] = "erro"; r["erro"] = str(e)[:300]
             print("  ERRO:", e)
         mudou = True

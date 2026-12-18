@@ -98,7 +98,7 @@ m1_096,2026-12-18T00:25:00,imagem,m1/m1_096.jpg,,publicado,17920820862475119,0,
 m1_097,2026-12-18T00:27:00,imagem,m1/m1_097.jpg,,publicado,18106176983672681,0,
 m1_098,2026-12-18T00:29:00,imagem,m1/m1_098.jpg,,publicado,18043220486896239,0,
 m1_099,2026-12-18T00:31:00,imagem,m1/m1_099.jpg,,publicado,18130508962702589,0,
-m1_100,2026-12-18T11:00:00,imagem,m1/m1_100.jpg,,erro,,1,"HTTP 400: {""error"":{""message"":""User access is restricted"",""code"":25,""type"":""OAuthException"",""error_subcode"":2207050,""is_transient"":false,""error_user_msg"":""A conta do Instagram foi restringida."",""error_user_title"":""O usuário foi restringido"",""fbtrace_id"":""AjO5iGb4SwyvN9Qh-VtnD8X""}}"
+m1_100,2026-12-18T11:00:00,imagem,m1/m1_100.jpg,,erro,,1,"HTTP 400: {""error"":{""message"":""User access is restricted"",""code"":25,""type"":""OAuthException"",""error_subcode"":2207050,""is_transient"":false,""error_user_msg"":""A conta do Instagram foi restringida."",""error_user_title"":""O usuário foi restringido"",""fbtrace_id"":""ADYM-lIipGtPxkJA5eyRwTU""}}"
 m1_1000,2026-12-18T11:10:00,imagem,m1/m1_1000.jpg,,pendente,,0,
 m1_1001,2026-12-19T08:00:00,imagem,m1/m1_1001.jpg,,pendente,,0,
 m1_1002,2026-12-19T10:24:00,imagem,m1/m1_1002.jpg,,pendente,,0,

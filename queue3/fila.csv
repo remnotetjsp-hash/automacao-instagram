@@ -264,7 +264,7 @@ m1_262,2026-12-21T20:50:54,imagem,m1/m1_262.jpg,,publicado,18243358291323524,0,
 m1_263,2026-12-21T21:05:18,imagem,m1/m1_263.jpg,,publicado,18113417801221249,0,
 m1_264,2026-12-21T21:19:42,imagem,m1/m1_264.jpg,,publicado,17892788874625919,0,
 m1_265,2026-12-21T21:34:06,imagem,m1/m1_265.jpg,,publicado,18228543580345026,0,
-m1_266,2026-12-21T21:48:30,imagem,m1/m1_266.jpg,,pendente,,0,
+m1_266,2026-12-21T21:48:30,imagem,m1/m1_266.jpg,,erro,,1,"HTTP 500: {""error"":{""message"":""An unexpected error has occurred. Please retry your request later."",""code"":2,""type"":""OAuthException"",""is_transient"":true,""fbtrace_id"":""AsjuSUKO8QQ5HF0EoyVlC6d""}}"
 m1_267,2026-12-21T22:02:54,imagem,m1/m1_267.jpg,,pendente,,0,
 m1_268,2026-12-21T22:17:18,imagem,m1/m1_268.jpg,,pendente,,0,
 m1_269,2026-12-21T22:31:42,imagem,m1/m1_269.jpg,,pendente,,0,

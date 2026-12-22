@@ -340,7 +340,7 @@ m2_338,2026-12-22T16:17:18,imagem,m2/m2_338.jpg,,publicado,18503183641104102,0,
 m2_339,2026-12-22T16:31:42,imagem,m2/m2_339.jpg,,publicado,18124534816984236,0,
 m2_340,2026-12-22T16:46:06,imagem,m2/m2_340.jpg,,publicado,17916829626575475,0,
 m2_341,2026-12-22T17:00:30,imagem,m2/m2_341.jpg,,publicado,17978655360190868,0,
-m2_342,2026-12-22T17:14:54,imagem,m2/m2_342.jpg,,erro,,1,"HTTP 500: {""error"":{""message"":""An unexpected error has occurred. Please retry your request later."",""code"":2,""type"":""OAuthException"",""is_transient"":true,""fbtrace_id"":""AsUzwJG1Bpt9AcqGFp4GGm1""}}"
+m2_342,2026-12-22T17:14:54,imagem,m2/m2_342.jpg,,publicado,18139465022484043,1,
 m2_343,2026-12-22T17:29:18,imagem,m2/m2_343.jpg,,pendente,,0,
 m2_344,2026-12-22T17:43:42,imagem,m2/m2_344.jpg,,pendente,,0,
 m2_345,2026-12-22T17:58:06,imagem,m2/m2_345.jpg,,pendente,,0,

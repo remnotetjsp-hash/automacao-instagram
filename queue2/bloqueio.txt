@@ -1,3 +1,0 @@
-ate=2026-12-25T23:43:21
-motivo=objeto/permissao da conta
-erro=HTTP 400: {"error":{"message":"Unsupported post request. Object with ID '17841457384286824' does not exist, cannot be loaded due to missing permissions, or does not support this operation. Please read

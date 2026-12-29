@@ -1019,7 +1019,7 @@ m1_1017,2026-12-29T10:02:54,imagem,m1/m1_1017.jpg,,publicado,18085487555756423,0
 m1_1018,2026-12-29T10:17:18,imagem,m1/m1_1018.jpg,,publicado,17959193349343853,0,
 m1_1019,2026-12-29T10:31:42,imagem,m1/m1_1019.jpg,,publicado,18602210851068847,0,
 m1_1020,2026-12-29T10:46:06,imagem,m1/m1_1020.jpg,,publicado,18099487232679954,0,
-m1_1021,2026-12-29T11:00:30,imagem,m1/m1_1021.jpg,,pendente,,0,
+m1_1021,2026-12-29T11:00:30,imagem,m1/m1_1021.jpg,,erro,,1,"HTTP 400: {""error"":{""message"":""Only photo or video can be accepted as media type."",""code"":9004,""type"":""OAuthException"",""error_subcode"":2207052,""is_transient"":false,""error_user_msg"":""Não foi possível obter a mídia deste URI: https://raw.githubusercontent.com/remnotetjsp-hash/automacao-instagram/main/"
 m1_1022,2026-12-29T11:14:54,imagem,m1/m1_1022.jpg,,pendente,,0,
 m1_1023,2026-12-29T11:29:18,imagem,m1/m1_1023.jpg,,pendente,,0,
 m1_1024,2026-12-29T11:43:42,imagem,m1/m1_1024.jpg,,pendente,,0,

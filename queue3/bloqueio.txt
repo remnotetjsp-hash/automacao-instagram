@@ -1,0 +1,3 @@
+ate=2027-01-01T21:35:26
+motivo=restricao de atividade (spam) 2207051
+erro=HTTP 403: {"error":{"message":"Application request limit reached","code":4,"type":"OAuthException","error_subcode":2207051,"is_transient":false,"error_user_msg":"Restringimos determinadas atividades p

@@ -1,1 +1,1 @@
-teto 50 por 86400s; usados 16 em 01/01 21:55
+teto 50 por 86400s; usados 12 em 02/01 07:48
